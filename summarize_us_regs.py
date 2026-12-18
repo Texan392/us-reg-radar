@@ -260,7 +260,7 @@ def load_documents() -> list[dict]:
             "먼저 이 폴더에서 python3 fetch_us_regs.py 를 실행하세요."
         )
     payload = json.loads(RAW_PATH.read_text(encoding="utf-8"))
-    documents = payload.get("results") or []
+    documents = payload if isinstance(payload, list) else (payload.get("results") or [])
     if not documents:
         sys.exit(f"{RAW_PATH.name} 안에 문서가 없습니다. fetch_us_regs.py 를 다시 실행하세요.")
     return documents
