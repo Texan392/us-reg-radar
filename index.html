@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>US Regulatory Radar — 한국 제조·장비·전력 진출 브리핑</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", Roboto, sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
+
+  <!-- 상단 헤더 -->
+  <header class="bg-slate-950 text-white border-b border-slate-800 sticky top-0 z-30">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-emerald-500 text-slate-950 font-black flex items-center justify-center text-sm shadow">
+          US
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <h1 id="header-title" class="text-base sm:text-lg font-bold tracking-tight">
+              미국 규제 레이더 브리핑
+            </h1>
+            <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-semibold">
+              Federal Register Live
+            </span>
+          </div>
+          <p id="header-sub" class="text-xs text-slate-400">
+            OSHA · BIS · EPA · DOE 공식 연방관보 기반 | 생성 시각: 2026-12-18 10:59
+          </p>
+        </div>
+      </div>
+
+      <!-- 언어 전환 버튼 -->
+      <div class="flex items-center gap-1 bg-slate-900 p-1 rounded-xl border border-slate-800 text-xs font-semibold">
+        <button id="lang-ko" onclick="setLang('ko')" class="px-3 py-1.5 rounded-lg bg-emerald-500 text-slate-950 transition">
+          한국어 보기
+        </button>
+        <button id="lang-en" onclick="setLang('en')" class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition">
+          English
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 필터 컨트롤 바 -->
+  <section class="bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <!-- 산업 필터 -->
+        <div id="industry-filters" class="flex flex-wrap items-center gap-1.5"></div>
+
+        <!-- 관련도 필터 & 검색 -->
+        <div class="flex flex-wrap items-center gap-3">
+          <label class="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 cursor-pointer select-none bg-slate-100 hover:bg-slate-200/70 px-3 py-1.5 rounded-lg transition">
+            <input id="relevance-toggle" type="checkbox" onchange="renderCards()" class="w-4 h-4 accent-emerald-600 rounded" />
+            <span id="relevance-label">HIGH / MEDIUM만 보기</span>
+          </label>
+          <input id="search-box" type="text" oninput="renderCards()" placeholder="키워드 검색 (OSHA, EPA, PFAS...)"
+            class="text-xs px-3 py-1.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-emerald-500 w-52" />
+        </div>
+      </div>
+
+      <!-- 기관별 필터 -->
+      <div id="agency-filters" class="flex flex-wrap items-center gap-1.5"></div>
+
+      <!-- 요약 통계 바 -->
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 pt-1 border-t border-slate-100">
+        <div id="stats-text"></div>
+        <div id="source-note" class="text-[11px] text-slate-400"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 메인 카드 리스트 -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+    <div id="cards-container" class="grid grid-cols-1 gap-4"></div>
+  </main>
+
+  <!-- 최하단 고정 면책 문구 -->
+  <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-10">
+    <div class="max-w-6xl mx-auto px-4 py-4 text-xs leading-relaxed flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+      <p id="footer-disclaimer"></p>
+      <span class="text-[11px] text-slate-500 shrink-0">Source: federalregister.gov API</span>
+    </div>
+  </footer>
+
+  <script>
+    const DOCS = [{"id": 1, "title_en": "Nevada: Codification and Incorporation by Reference of Approved Underground Storage Tank Program; Withdrawal", "title_ko": "네바다주: 승인된 지하저장탱크 프로그램의 성문화 및 참조 편입; 철회", "summary_ko": ["EPA는 반대 의견을 접수함에 따라 2026년 10월 22일에 발표된 네바다주 지하저장탱크 프로그램 관련 직접 최종 규칙을 철회합니다.", "시행일은 2026년 12월 17일이며, 의견 마감일은 없음입니다.", "한국 진출 제조 기업이 원문 기준으로 확인할 점은 이번 문서만으로는 확인할 수 없습니다."], "summary_en": ["The EPA is withdrawing the direct final rule regarding the Nevada underground storage tank program due to receiving adverse comments.", "The effective date is December 17, 2026, and there is no comment close date; specific impacts for manufacturing companies cannot be determined from this document alone."], "agencies": [{"code": "EPA", "full": "Environmental Protection Agency"}], "industry_tags": [], "relevance": "LOW", "type": "Rule", "publication_date": "2026-12-17", "effective_on": "2026-12-17", "comments_close_on": "", "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25691/nevada-codification-and-incorporation-by-reference-of-approved-underground-storage-tank-program"}, {"id": 2, "title_en": "Arizona: Approval of State Coal Combustion Residuals Permit Program", "title_ko": "애리조나주: 주 석탄 연소 잔류물 허가 프로그램 승인", "summary_ko": ["EPA가 애리조나주의 석탄 연소 잔류물 부분 허가 프로그램을 승인할 것을 제안하고 있습니다.", "시행일은 없음이며, 의견 마감일은 2027년 2월 16일입니다.", "이번 문서만으로는 한국 진출 제조 기업에 대한 직접적인 영향이나 확인할 점을 알 수 없습니다."], "summary_en": ["The EPA is proposing to approve Arizona's partial Coal Combustion Residuals permit program under the Resource Conservation and Recovery Act.", "There is no effective date, and the public comment period closes on February 16, 2027, with no direct obligations specified for manufacturing companies from this document alone."], "agencies": [{"code": "EPA", "full": "Environmental Protection Agency"}], "industry_tags": [], "relevance": "LOW", "type": "Proposed Rule", "publication_date": "2026-12-17", "effective_on": "", "comments_close_on": "2027-02-16", "html_url": "https://www.federalregister.gov/documents/2026/12/17/2026-25636/arizona-approval-of-state-coal-combustion-residuals-permit-program"}, {"id": 3, "title_en": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies", "title_ko": "핵심 양자 및 반도체 기술에 대한 특정 통제 이행", "summary_ko": ["상무부 산업안보국(BIS)은 대규모 헬륨 냉동 시스템, 저온 전자 컴퓨터 설계 자동화(Cryo-ECAD) 소프트웨어, 초안정 공진기 캐비티, 이면 전력 공급(BSPD) 소프트웨어 및 기술에 대해 전 세계적인 허가 요건을 시행하며, 상무부 통제 목록에 4개의 새로운 수출 통제 분류 번호(ECCN)를 추가하고 4개를 수정합니다.", "시행일은 2026년 12월 15일이며, 의견 마감일은 2027년 2월 16일입니다.", "한국 진출 반도체 제조 기업은 해당 양자 및 반도체 기술과 관련된 수출 통제 및 허가 요건의 변경 사항과 공개 의견 제출 기회를 확인해야 합니다."], "summary_en": ["The Bureau of Industry and Security is implementing worldwide licensing requirements and adding or revising export control classification numbers for certain critical quantum and semiconductor commodities, software, and technologies.", "The effective date is December 15, 2026, and the public comment close date is February 16, 2027, during which relevant semiconductor companies should review the licensing requirements."], "agencies": [{"code": "BIS", "full": "Industry and Security Bureau"}], "industry_tags": ["semiconductor"], "relevance": "HIGH", "type": "Rule", "publication_date": "2026-12-15", "effective_on": "2026-12-15", "comments_close_on": "2027-02-16", "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies"}, {"id": 4, "title_en": "Implementation of the Executive Order Entitled “Zero-Based Regulatory Budgeting to Unleash American Energy”", "title_ko": "미국 에너지를 해방하기 위한 제로 기반 규제 예산 편성 행정명령의 이행", "summary_ko": ["위원회는 규정에 조건부 일몰 기한을 삽입하기 위해 규정을 개정하고 행정명령 제14270호에 대응하여 유의미한 공중 의견에 대한 답변을 제공합니다.", "시행일은 2027년 1월 29일이며, 의견 마감일은 없음입니다.", "이번 문서만으로는 직접적인 의무가 명시되지 않았으므로 전력 및 관련 설비 분야 기업은 규정 개정 및 일몰 기한 설정에 따른 간접적 영향을 확인할 수 있습니다."], "summary_en": ["The Commission is revising its regulations to insert a conditional sunset date in response to an Executive Order regarding zero-based regulatory budgeting.", "The effective date is January 29, 2027, and there is no comment close date provided."], "agencies": [{"code": "DOE", "full": "Energy Department"}, {"code": "FERC", "full": "Federal Energy Regulatory Commission"}], "industry_tags": ["power_electrical"], "relevance": "MEDIUM", "type": "Rule", "publication_date": "2026-12-15", "effective_on": "2027-01-29", "comments_close_on": "", "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25535/implementation-of-the-executive-order-entitled-zero-based-regulatory-budgeting-to-unleash-american"}, {"id": 5, "title_en": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products", "title_ko": "에너지 보전 프로그램: 소비자 재래식 조리 제품에 대한 에너지 보전 기준", "summary_ko": ["미국 에너지부가 제5순회항소법원의 판결에 따라 2024년 2월 14일에 공고된 직판 규칙에 규정된 소비자 재래식 조리 제품에 대한 기준을 철회하고 있습니다.", "시행일은 2026년 12월 14일이며, 의견 마감일은 없음입니다.", "이번 문서만으로는 관련 기업에 대한 직접적인 영향을 확인할 수 없습니다."], "summary_en": ["The Department of Energy is removing standards for consumer conventional cooking products issued in a previous direct final rule in compliance with a court decision.", "The effective date is December 14, 2026, and the comments close date is none; direct impacts cannot be confirmed solely from this document."], "agencies": [{"code": "DOE", "full": "Energy Department"}], "industry_tags": [], "relevance": "LOW", "type": "Rule", "publication_date": "2026-12-14", "effective_on": "2026-12-14", "comments_close_on": "", "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products"}, {"id": 6, "title_en": "Revisions to Syria's Country Group Status Under the Export Administration Regulations", "title_ko": "수출관리규정(EAR)에 따른 시리아의 국가 그룹 지위 개정", "summary_ko": ["상무부는 미국과 시리아의 관계 변화를 반영하고 상업적 관여를 촉진하기 위해 시리아에 대한 수출 통제를 완화하여 시리아를 국가 그룹 B에 추가하고 EAR99 품목의 수출 등에 대한 허가 요건을 제거합니다.", "시행일은 2026년 12월 8일이며, 의견 마감일은 없음입니다.", "이번 문서만으로는 특정 제조업에 대한 직접적인 영향이나 확인할 점을 알 수 없습니다."], "summary_en": ["This final rule eases export controls on Syria by removing it from certain restrictive country groups and adding it to Country Group B under the Export Administration Regulations.", "The effective date is December 8, 2026, and there is no comment closing date specified."], "agencies": [{"code": "BIS", "full": "Industry and Security Bureau"}], "industry_tags": [], "relevance": "LOW", "type": "Rule", "publication_date": "2026-12-10", "effective_on": "2026-12-08", "comments_close_on": "", "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations"}, {"id": 7, "title_en": "Nebraska: Approval of State Coal Combustion Residuals Permit Program", "title_ko": "네브래스카: 주 석탄 연소 부산물 허가 프로그램 승인", "summary_ko": ["환경청(EPA)은 자원보전 및 복원법(RCRA)에 따라 네브래스카주의 부분 석탄 연소 부산물(CCR) 허가 프로그램을 승인할 것을 제안하고 있습니다.", "시행일은 없음이며, 의견 마감일은 2027년 2월 8일입니다.", "이번 문서만으로는 관련 기업에 대한 직접적인 조치를 확인할 수 없습니다."], "summary_en": ["The Environmental Protection Agency is proposing to approve the Nebraska partial Coal Combustion Residuals permit program.", "There is no effective date, and the public comment period closes on February 8, 2027."], "agencies": [{"code": "EPA", "full": "Environmental Protection Agency"}], "industry_tags": [], "relevance": "LOW", "type": "Proposed Rule", "publication_date": "2026-12-10", "effective_on": "", "comments_close_on": "2027-02-08", "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25033/nebraska-approval-of-state-coal-combustion-residuals-permit-program"}, {"id": 8, "title_en": "Additions to the Entity List", "title_ko": "엔티티 리스트 추가", "summary_ko": ["미국 상무부 산업안보국(BIS)이 수출관리규정(EAR)을 개정하여 말레이시아, 싱가포르, 태국 소재 7개 엔티티를 엔티티 리스트에 추가한다고 공지했습니다.", "시행일은 2026년 11월 23일이며, 의견 마감일은 없음입니다.", "한국 진출 제조 기업이 원문 기준으로 확인할 점: 이번 문서만으로는 직접적인 영향을 확인할 수 없습니다."], "summary_en": ["The Bureau of Industry and Security (BIS) is amending the Export Administration Regulations (EAR) by adding 7 entities to the Entity List under Malaysia, Singapore, and Thailand for acting contrary to U.S. national security or foreign policy interests.", "The effective date is November 23, 2026, and there is no comment close date mentioned. For Korean companies, direct impacts cannot be determined from this document alone."], "agencies": [{"code": "BIS", "full": "Industry and Security Bureau"}], "industry_tags": ["semiconductor"], "relevance": "LOW", "type": "Rule", "publication_date": "2026-11-25", "effective_on": "2026-11-23", "comments_close_on": "", "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list"}, {"id": 9, "title_en": "Denial of Rehearing Requests by Operation of Law Under the Commission's Rules of Practice and Procedure", "title_ko": "위원회 실무 및 절차 규칙에 따른 법률 효력에 의한 재심 청구 기각", "summary_ko": ["연방에너지규제위원회(FERC)는 특정 기간 내 위원회 조치가 없을 경우 재심 청구가 기각되는 상황을 다루는 규정을 개정하며, 연방전력법(FPA) 및 천연가스법(NGA)의 재심 및 사법 심사 조항의 적용을 받는 사안에만 이 규정이 적용되도록 변경합니다.", "시행일은 2026년 12-24이며, 의견 마감일은 없음입니다.", "미국 내 전력 관련 활동을 하는 한국 기업은 연방전력법 및 천연가스법 적용 사안에 대한 재심 청구 절차 변화를 확인할 수 있습니다."], "summary_en": ["This rule revises regulations addressing the denial of rehearing requests by operation of law, limiting the rule to matters subject to the Federal Power Act and Natural Gas Act.", "Effective date is 2026-12-24 and comments close date is none; the document relates to FERC practice and procedure rules."], "agencies": [{"code": "DOE", "full": "Energy Department"}, {"code": "FERC", "full": "Federal Energy Regulatory Commission"}], "industry_tags": ["power_electrical"], "relevance": "MEDIUM", "type": "Rule", "publication_date": "2026-11-24", "effective_on": "2026-12-24", "comments_close_on": "", "html_url": "https://www.federalregister.gov/documents/2026/11/24/2026-23884/denial-of-rehearing-requests-by-operation-of-law-under-the-commissions-rules-of-practice-and"}, {"id": 10, "title_en": "Rescission of Coordinated Enforcement Regulations", "title_ko": "조정된 집행 규정의 폐지", "summary_ko": ["노동부는 임시 및 계절 농업 노동자와 관련된 임금근로시간국, 산업안전보건청, 고용훈련국 간의 집행 활동 조정을 위한 공식 절차를 수립했던 규정을 폐지합니다.", "시행일은 2026년 9월 30일이며, 의견 마감일은 없음입니다.", "이번 문서만으로는 한국 진출 제조 기업이 확인할 점을 알 수 없습니다."], "summary_en": ["The Department of Labor is rescinding regulations that established formal coordination procedures for enforcement activities among specific agencies regarding migrant and seasonal farmworkers.", "The effective date is September 30, 2026, with no comment close date, and this document does not provide direct action items for manufacturing enterprises."], "agencies": [{"code": "Employment and Tra…", "full": "Employment and Training Administration"}, {"code": "Wage and Hour Divi…", "full": "Wage and Hour Division"}, {"code": "OSHA", "full": "Occupational Safety and Health Administration"}], "industry_tags": [], "relevance": "LOW", "type": "Rule", "publication_date": "2026-08-31", "effective_on": "2026-09-30", "comments_close_on": "", "html_url": "https://www.federalregister.gov/documents/2026/08/31/2026-17726/rescission-of-coordinated-enforcement-regulations"}, {"id": 11, "title_en": "Benzene", "title_ko": "벤젠", "summary_ko": ["노동부와 직업안전위생국(OSHA)이 벤젠 기준 개정안에 대해 이해관계자들이 의견을 제출할 수 있도록 추가 의견 수렴 기간을 제공합니다.", "시행일은 없음, 의견 마감일은 2026년 08월 27일입니다.", "이번 문서만으로는 확인할 수 없으며 원문 외의 직접적인 의무는 명시되어 있지 않습니다."], "summary_en": ["OSHA is reopening the rulemaking record for the Benzene standard to provide an additional 30-day public comment period.", "Effective date is none, and comments close on 2026-08-27; refer to the text for further details."], "agencies": [{"code": "OSHA", "full": "Occupational Safety and Health Administration"}], "industry_tags": [], "relevance": "LOW", "type": "Proposed Rule", "publication_date": "2026-07-28", "effective_on": "", "comments_close_on": "2026-08-27", "html_url": "https://www.federalregister.gov/documents/2026/07/28/2026-15227/benzene"}, {"id": 12, "title_en": "Methylene Chloride", "title_ko": "메틸렌 클로라이드", "summary_ko": ["노동부 산하 직업안전위생국(OSHA)이 메틸렌 클로라이드 기준 개정안에 대해 추가 의견 수렴 기간을 제공하기 위해 기록을 재개한다고 공지했습니다.", "시행일은 없음이며, 의견 마감일은 2026년 8월 21일입니다.", "이번 문서만으로는 특정 제조 기업에 대한 직접적인 의무나 영향을 확인할 수 없습니다."], "summary_en": ["OSHA is reopening the rulemaking record to provide an additional comment period for the proposed revision to the Methylene Chloride standard.", "There is no effective date, and comments close on August 21, 2026."], "agencies": [{"code": "OSHA", "full": "Occupational Safety and Health Administration"}], "industry_tags": [], "relevance": "LOW", "type": "Proposed Rule", "publication_date": "2026-07-22", "effective_on": "", "comments_close_on": "2026-08-21", "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14854/methylene-chloride"}];
+    const SOURCE_DISCLAIMER = "참고용 모니터링 요약이며 법률 자문이 아닙니다.";
+
+    let currentLang = "ko";
+    let currentIndustry = "ALL";
+    let currentAgency = "ALL";
+
+    const INDUSTRY_META = {
+      ALL: { ko: "전체", en: "All Industries" },
+      semiconductor: { ko: "반도체·장비", en: "Semiconductor & Equip" },
+      robotics_machinery: { ko: "로봇·기계", en: "Robotics & Machinery" },
+      power_electrical: { ko: "전력·전기", en: "Power & Electrical" },
+      auto_ev_parts: { ko: "자동차부품", en: "Auto & EV Parts" }
+    };
+
+    const UI_TEXT = {
+      ko: {
+        headerTitle: "미국 규제 레이더 브리핑",
+        headerSub: "OSHA · BIS · EPA · DOE 공식 연방관보 기반 | 생성 시각: 2026-12-18 10:59",
+        allAgencies: "전체 기관",
+        relevanceLabel: "HIGH / MEDIUM만 보기",
+        searchPlaceholder: "키워드 검색 (OSHA, EPA, 에너지...)",
+        pubDate: "발표일",
+        effectiveDate: "시행일",
+        commentDue: "의견마감",
+        sourceBtn: "미국 연방관보 공식 원문 보기 ↗",
+        noSummary: "요약 정보가 없습니다. 아래 공식 원문을 확인해 주세요.",
+        emptyState: "선택한 필터 조건에 맞는 규제 문서가 없습니다. 필터를 '전체'로 바꾸거나 체크박스를 해제해 보세요.",
+        untagged: "일반/기타",
+        disclaimer: "※ 공개된 미국 연방관보(Federal Register) 기반 모니터링 요약이며 법률·인증 자문이 아닙니다. 중요한 의사결정 전 반드시 공식 원문을 확인하세요."
+      },
+      en: {
+        headerTitle: "U.S. Regulatory Radar Briefing",
+        headerSub: "Official U.S. Federal Register (OSHA · BIS · EPA · DOE) | Generated: 2026-12-18 10:59",
+        allAgencies: "All Agencies",
+        relevanceLabel: "HIGH / MEDIUM Only",
+        searchPlaceholder: "Search keywords (OSHA, EPA, energy...)",
+        pubDate: "Published",
+        effectiveDate: "Effective",
+        commentDue: "Comments Close",
+        sourceBtn: "View Official Federal Register Source ↗",
+        noSummary: "No summary available. Please check the official source link below.",
+        emptyState: "No regulatory documents match the current filters. Try selecting 'All Industries' or unchecking the relevance filter.",
+        untagged: "General / Other",
+        disclaimer: "※ Informational monitoring summary based on public U.S. Federal Register data. Not legal or certification advice. Always verify against the official source."
+      }
+    };
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function agencyColorClass(code) {
+      const map = {
+        OSHA: "bg-orange-100 text-orange-800 border-orange-200",
+        BIS: "bg-indigo-100 text-indigo-800 border-indigo-200",
+        EPA: "bg-emerald-100 text-emerald-800 border-emerald-200",
+        DOE: "bg-sky-100 text-sky-800 border-sky-200",
+        FERC: "bg-cyan-100 text-cyan-800 border-cyan-200"
+      };
+      return map[code] || "bg-slate-100 text-slate-700 border-slate-200";
+    }
+
+    function relevanceBadgeClass(rel) {
+      if (rel === "HIGH") return "bg-rose-100 text-rose-700 border-rose-200";
+      if (rel === "MEDIUM") return "bg-amber-100 text-amber-800 border-amber-200";
+      return "bg-slate-100 text-slate-500 border-slate-200";
+    }
+
+    function docTypeBadgeClass(docType) {
+      const t = String(docType || "").toLowerCase();
+      if (t.includes("proposed") || t === "prorule") {
+        return "bg-amber-50 text-amber-800 border border-amber-200";
+      }
+      if (t === "rule") {
+        return "bg-blue-50 text-blue-800 border border-blue-200";
+      }
+      return "bg-slate-100 text-slate-600";
+    }
+
+    function setLang(lang) {
+      currentLang = lang;
+      const koBtn = document.getElementById("lang-ko");
+      const enBtn = document.getElementById("lang-en");
+
+      if (lang === "ko") {
+        koBtn.className = "px-3 py-1.5 rounded-lg bg-emerald-500 text-slate-950 transition";
+        enBtn.className = "px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition";
+      } else {
+        enBtn.className = "px-3 py-1.5 rounded-lg bg-emerald-500 text-slate-950 transition";
+        koBtn.className = "px-3 py-1.5 rounded-lg text-slate-300 hover:text-white transition";
+      }
+      renderAll();
+    }
+
+    function setIndustry(ind) {
+      currentIndustry = ind;
+      renderAll();
+    }
+
+    function setAgency(ag) {
+      currentAgency = ag;
+      renderAll();
+    }
+
+    function renderAgencyFilters() {
+      const t = UI_TEXT[currentLang];
+      const container = document.getElementById("agency-filters");
+      const keys = ["ALL", "OSHA", "BIS", "EPA", "DOE"];
+
+      container.innerHTML = keys.map(key => {
+        const count = key === "ALL"
+          ? DOCS.length
+          : DOCS.filter(d => (d.agencies || []).some(a => a.code === key)).length;
+        const active = currentAgency === key;
+        const label = key === "ALL" ? t.allAgencies : key;
+        const cls = active
+          ? "bg-emerald-600 text-white border-emerald-600"
+          : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100";
+
+        return `
+          <button onclick="setAgency('${key}')"
+            class="px-2.5 py-1 rounded-lg text-[11px] font-bold border transition flex items-center gap-1.5 ${cls}">
+            <span>${escapeHtml(label)}</span>
+            <span class="text-[10px] px-1.5 py-0.5 rounded-full ${active ? 'bg-white/20 text-white' : 'bg-white text-slate-500'}">${count}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderIndustryFilters() {
+      const container = document.getElementById("industry-filters");
+      const keys = ["ALL", "semiconductor", "robotics_machinery", "power_electrical", "auto_ev_parts"];
+
+      container.innerHTML = keys.map(key => {
+        const count = key === "ALL"
+          ? DOCS.length
+          : DOCS.filter(d => (d.industry_tags || []).includes(key)).length;
+        const active = currentIndustry === key;
+        const label = INDUSTRY_META[key][currentLang];
+        const cls = active
+          ? "bg-slate-900 text-white border-slate-900"
+          : "bg-white text-slate-600 border-slate-200 hover:bg-slate-50";
+
+        return `
+          <button onclick="setIndustry('${key}')"
+            class="px-3 py-1.5 rounded-full text-xs font-semibold border transition flex items-center gap-1.5 ${cls}">
+            <span>${escapeHtml(label)}</span>
+            <span class="text-[10px] px-1.5 py-0.5 rounded-full ${active ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-500'}">${count}</span>
+          </button>
+        `;
+      }).join("");
+    }
+
+    function renderCards() {
+      const t = UI_TEXT[currentLang];
+      const onlyImportant = document.getElementById("relevance-toggle").checked;
+      const query = (document.getElementById("search-box").value || "").trim().toLowerCase();
+
+      const filtered = DOCS.filter(doc => {
+        const indOk = currentIndustry === "ALL" || (doc.industry_tags || []).includes(currentIndustry);
+        const agOk = currentAgency === "ALL" || (doc.agencies || []).some(a => a.code === currentAgency);
+        const relOk = !onlyImportant || doc.relevance === "HIGH" || doc.relevance === "MEDIUM";
+        const hay = [
+          doc.title_ko,
+          doc.title_en,
+          ...(doc.summary_ko || []),
+          ...(doc.summary_en || []),
+          ...(doc.agencies || []).map(a => a.code + " " + a.full),
+          ...(doc.industry_tags || [])
+        ].join(" ").toLowerCase();
+        const queryOk = !query || hay.includes(query);
+        return indOk && agOk && relOk && queryOk;
+      });
+
+      const highMedCount = DOCS.filter(d => d.relevance === "HIGH" || d.relevance === "MEDIUM").length;
+      document.getElementById("stats-text").innerHTML = currentLang === "ko"
+        ? `표시 중 <strong class="text-slate-900">${filtered.length}건</strong> / 전체 ${DOCS.length}건 (HIGH·MEDIUM: <strong class="text-emerald-700">${highMedCount}건</strong>)`
+        : `Showing <strong class="text-slate-900">${filtered.length}</strong> of ${DOCS.length} documents (HIGH/MEDIUM: <strong class="text-emerald-700">${highMedCount}</strong>)`;
+
+      const container = document.getElementById("cards-container");
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="bg-white rounded-2xl border border-slate-200 p-10 text-center text-sm text-slate-500">
+            ${escapeHtml(t.emptyState)}
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = filtered.map(doc => {
+        const title = currentLang === "ko" ? doc.title_ko : doc.title_en;
+        const subtitle = currentLang === "ko" && doc.title_en && doc.title_en !== doc.title_ko
+          ? `<div class="text-xs text-slate-400 mt-1">${escapeHtml(doc.title_en)}</div>`
+          : "";
+        const lines = currentLang === "ko" ? doc.summary_ko : doc.summary_en;
+
+        const agencyBadges = (doc.agencies || []).map(a =>
+          `<span title="${escapeHtml(a.full)}" class="text-[11px] font-bold px-2.5 py-0.5 rounded-md border ${agencyColorClass(a.code)}">${escapeHtml(a.code)}</span>`
+        ).join("");
+
+        const tagBadges = (doc.industry_tags && doc.industry_tags.length > 0)
+          ? doc.industry_tags.map(tag => {
+              const label = INDUSTRY_META[tag] ? INDUSTRY_META[tag][currentLang] : tag;
+              return `<span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200"># ${escapeHtml(label)}</span>`;
+            }).join("")
+          : `<span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-slate-100 text-slate-500">${escapeHtml(t.untagged)}</span>`;
+
+        const dateBadges = [
+          doc.publication_date
+            ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-slate-100 text-slate-600">📅 ${t.pubDate}: <strong>${escapeHtml(doc.publication_date)}</strong></span>`
+            : "",
+          doc.effective_on
+            ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-blue-50 text-blue-700 border border-blue-200">⚡ ${t.effectiveDate}: <strong>${escapeHtml(doc.effective_on)}</strong></span>`
+            : "",
+          doc.comments_close_on
+            ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-rose-50 text-rose-700 border border-rose-200">⏰ ${t.commentDue}: <strong>${escapeHtml(doc.comments_close_on)}</strong></span>`
+            : ""
+        ].filter(Boolean).join("");
+
+        const summaryHtml = (lines && lines.length > 0)
+          ? `<ul class="space-y-1.5 text-sm text-slate-700 leading-relaxed">
+              ${lines.map(l => `<li class="flex gap-2"><span class="text-emerald-600 font-bold">•</span><span>${escapeHtml(l)}</span></li>`).join("")}
+             </ul>`
+          : `<p class="text-sm text-slate-400 italic">${escapeHtml(t.noSummary)}</p>`;
+
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:shadow-md transition space-y-3.5">
+            <!-- 상단 배지 줄 -->
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex flex-wrap items-center gap-1.5">
+                ${agencyBadges}
+                <span class="text-[11px] font-semibold px-2 py-0.5 rounded ${docTypeBadgeClass(doc.type)}">${escapeHtml(doc.type)}</span>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded border ${relevanceBadgeClass(doc.relevance)}">
+                  ${escapeHtml(doc.relevance)}
+                </span>
+              </div>
+              <div class="flex flex-wrap items-center gap-1.5">
+                ${tagBadges}
+              </div>
+            </div>
+
+            <!-- 제목 -->
+            <div>
+              <h2 class="text-base sm:text-lg font-bold text-slate-900 leading-snug">
+                ${escapeHtml(title)}
+              </h2>
+              ${subtitle}
+            </div>
+
+            <!-- 날짜 배지 -->
+            <div class="flex flex-wrap items-center gap-2 text-[11px]">
+              ${dateBadges}
+            </div>
+
+            <!-- 핵심 요약 -->
+            <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+              ${summaryHtml}
+            </div>
+
+            <!-- 하단 원문 링크 -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+              <span class="text-[11px] text-slate-400">
+                ${escapeHtml((doc.agencies || []).map(a => a.full).join(" · "))}
+              </span>
+              <a href="${escapeHtml(doc.html_url)}" target="_blank" rel="noopener noreferrer"
+                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold transition">
+                ${escapeHtml(t.sourceBtn)}
+              </a>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderAll() {
+      const t = UI_TEXT[currentLang];
+      document.getElementById("header-title").textContent = t.headerTitle;
+      document.getElementById("header-sub").textContent = t.headerSub;
+      document.getElementById("relevance-label").textContent = t.relevanceLabel;
+      document.getElementById("search-box").placeholder = t.searchPlaceholder;
+      document.getElementById("footer-disclaimer").textContent = t.disclaimer;
+      document.getElementById("source-note").textContent = SOURCE_DISCLAIMER || "";
+      renderIndustryFilters();
+      renderAgencyFilters();
+      renderCards();
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>
