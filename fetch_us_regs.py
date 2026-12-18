@@ -129,16 +129,16 @@ def detect_existing_format(path: Path) -> tuple[str, str | None, bool]:
     최상위 구조(list vs dict 키 이름)와 agencies 형식(str vs dict)을 파악합니다.
     """
     if not path.exists():
-        return ("list", None, True)
+        return ("dict", None, True)
 
     try:
         with path.open("r", encoding="utf-8") as f:
             existing = json.load(f)
     except Exception:
-        return ("list", None, True)
+        return ("dict", None, True)
 
-    container_type = "list"
-    dict_key = None
+    container_type = "dict"
+    dict_key = "results"
     sample_list = []
 
     if isinstance(existing, list):
