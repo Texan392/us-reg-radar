@@ -1,8 +1,8 @@
 {
-  "disclaimer": "참고용 모니터링 요약이며 법률 자문이 아닙니다.",
-  "note": "각 요약은 Federal Register 원문의 제목, abstract, 날짜, 기관, 링크에 있는 사실만 옮긴 것입니다.",
-  "model": "gemini-3.5-flash-lite",
-  "source_file": "raw_us_regs.json",
+  "updated_at": "2026-12-18T11:52:45",
+  "archive_since": "2026-01-01",
+  "disclaimer": "※ 공개된 미국 연방관보(Federal Register) 기반 모니터링 요약이며 법률·인증 자문이 아닙니다. 중요한 의사결정 전 반드시 공식 원문을 확인하세요.",
+  "count": 57,
   "documents": [
     {
       "publication_date": "2026-12-17",
@@ -107,6 +107,36 @@
       ]
     },
     {
+      "document_number": "2026-25447",
+      "target_agency": "BIS",
+      "publication_date": "2026-12-15",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies",
+      "abstract": "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies that are essential to U.S. national security--namely, large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology. To establish these controls, this interim final rule (IFR) adds four new Export Control Classification Numbers (ECCNs) to the Commerce Control List (CCL) and revises four existing ECCNs. This IFR amends the Export Administration Regulations (EAR) to ensure that the licensing requirements and policies are consistent with U.S. national security concerns related to these critical quantum and semiconductor technologies. BIS solicits public comments on these actions.",
+      "comments_close_on": "2027-02-16",
+      "effective_on": "2026-12-15",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/15/2026-25447/implementation-of-certain-controls-on-critical-quantum-and-semiconductor-technologies",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "핵심 양자 및 반도체 기술에 대한 특정 통제 이행",
+      "summary_ko": [
+        "미국 상무부 산업안보국(BIS)이 헬륨 냉동 시스템, 극저온 전자 컴퓨터 설계 자동화(Cryo-ECAD) 소프트웨어 등 핵심 양자 및 반도체 품목·소프트웨어·기술에 대해 전 세계 라이선스 요건을 시행함.",
+        "시행일: 2026-12-15, 의견마감일: 2027-02-16",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security (BIS) is implementing a worldwide licensing requirement on certain critical quantum and semiconductor commodities, software, and technologies such as large-scale helium refrigeration systems and Cryo-ECAD software.",
+        "This interim final rule is effective December 15, 2026, with public comments closing on February 16, 2027."
+      ]
+    },
+    {
       "publication_date": "2026-12-14",
       "type": "Rule",
       "agencies": [
@@ -128,6 +158,35 @@
       "summary_en": [
         "The Department of Energy is removing standards for consumer conventional cooking products issued in a direct final rule published on February 14, 2024, in compliance with a court decision.",
         "The effective date is December 14, 2026, and there is no comment close date. Direct impacts are not identified for the specific monitored industries from the text."
+      ]
+    },
+    {
+      "document_number": "2026-25249",
+      "target_agency": "DOE",
+      "publication_date": "2026-12-14",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Energy Conservation Program: Energy Conservation Standards for Consumer Conventional Cooking Products",
+      "abstract": "The U.S. Department of Energy (\"DOE\") is removing standards for consumer conventional cooking products issued in a direct final rule published on February 14, 2024, in compliance with a decision of the United States Court of Appeals for the Fifth Circuit.",
+      "comments_close_on": "",
+      "effective_on": "2026-12-14",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/14/2026-25249/energy-conservation-program-energy-conservation-standards-for-consumer-conventional-cooking-products",
+      "significant": false,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "LOW",
+      "title_ko": "에너지부: 소비자용 전통 조리기구 에너지 보존 기준 철회",
+      "summary_ko": [
+        "미국 에너지부(DOE)가 제5순회항소법원의 판결에 따라 2024년 2월 14일 발표된 직접최종규칙 내 소비자용 전통 조리기구에 대한 에너지 보존 기준을 철회함",
+        "시행일 및 의견마감일: 시행일 2026-12-14, 명시된 마감일 없음",
+        "한국 제조·진출 기업 실무 체크포인트: 본 규정은 소비자용 가전(조리기구)에 관한 것으로 산업용 장비 및 부품 제조사와의 직접 영향은 불명확하므로 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The U.S. Department of Energy is removing energy conservation standards for consumer conventional cooking products in compliance with a Fifth Circuit Court of Appeals decision.",
+        "The action is effective on December 14, 2026, with no comment deadline specified."
       ]
     },
     {
@@ -180,6 +239,237 @@
       ]
     },
     {
+      "document_number": "2026-25027",
+      "target_agency": "BIS",
+      "publication_date": "2026-12-10",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Revisions to Syria's Country Group Status Under the Export Administration Regulations",
+      "abstract": "In recognition of changes in the relationship between the United States and Syria, and to facilitate increased U.S. commercial engagement with Syria in support of U.S. economic and strategic interests, the Department of Commerce (Commerce) is issuing this final rule to ease export controls on Syria. This final rule removes Syria from Country Groups E and D:5 and adds Syria to Country Group B. As a result of these changes, items designated EAR99 (i.e., not listed on the Commerce Control List) will not require a license for export or reexport to Syria (unless they are controlled for another reason, such as a restricted end user or end use); arms embargo-related restrictions will be removed; and a greater number of license exceptions or portions of license exceptions will now be available for Syria. This final rule builds on the September 2, 2025 final rule, \"Relaxing Export Controls for Syria,\" that made changes to the Syria export control measures under the EAR, following Executive Order (E.O.) 14312 of June 30, 2025, in which the President waived certain restrictions on Syria. It also follows several related actions taken by the Department of State, including issuing a waiver of certain arms-related statutory restrictions on August 24, 2026, rescinding Syria's designation as a state sponsor of terrorism on August 24, 2026, and removing Syria from the list of countries subject to a policy of denial for the export of defense articles and defense services effective October 1, 2026.",
+      "comments_close_on": "",
+      "effective_on": "2026-12-08",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "수출관리규정(EAR)상 시리아 국가 그룹 지위 개정에 따른 수출 통제 완화",
+      "summary_ko": [
+        "상무부는 시리아에 대한 수출 통제를 완화하여 시리아를 국가 그룹 E 및 D:5에서 제외하고 국가 그룹 B에 추가함.",
+        "시행일: 2026년 12월 8일 (의견마감일: 명시된 시행일·마감일 없음)",
+        "한국 제조·진출 기업 실무 체크포인트: EAR99 품목의 시리아 수출 시 일반적으로 허가가 면제되나, 제한된 최종 사용자나 용도에 해당하지 않는지 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The Department of Commerce has issued a final rule removing Syria from Country Groups E and D:5 and adding it to Country Group B, easing export controls.",
+        "The rule took effect on December 8, 2026, allowing greater use of license exceptions and removing certain restrictions for EAR99 items."
+      ]
+    },
+    {
+      "document_number": "2026-24939",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-09",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Phasedown of Hydrofluorocarbons: Excluding Road and Intermodal Container Transport Refrigeration Units From the Hydrofluorocarbon Leak Repair Requirements",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is finalizing an exemption for road and intermodal container transport refrigeration units (TRUs) from the leak repair requirements established under the American Innovation and Manufacturing (AIM) Act. In the final rule \"Phasedown of Hydrofluorocarbons: Management of Certain Hydrofluorocarbons and Substitutes Under the American Innovation and Manufacturing Act of 2020,\" the EPA unintentionally established, among other provisions, leak repair requirements for refrigerant-containing appliances with a charge size of 15 pounds or more that contain a hydrofluorocarbon (HFC) or certain substitutes for HFCs. This final rule addresses an administrative petition and input received from industry and other interested parties relevant to the exemption. The EPA did not intend to subject road and intermodal container TRUs to the leak repair requirements and is issuing this final rule to address the applicability of these requirements.",
+      "comments_close_on": "",
+      "effective_on": "2027-01-08",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/09/2026-24939/phasedown-of-hydrofluorocarbons-excluding-road-and-intermodal-container-transport-refrigeration",
+      "significant": false,
+      "industry_tags": [
+        "auto_ev_parts",
+        "robotics_machinery"
+      ],
+      "relevance": "MEDIUM",
+      "title_ko": "수소불화탄소(HFC) 감축: 도로 및 복합운송 컨테이너용 냉동유닛(TRU) 누출 수리 요건 제외 최종 규칙",
+      "summary_ko": [
+        "미국 EPA는 도로 및 복합운송 컨테이너용 냉동유닛(TRU)을 미국혁신제조(AIM)법에 따른 HFC 누출 수리 의무 대상에서 면제함.",
+        "시행일은 2027년 1월 8일이며, 의견마감일은 명시된 시행일·마감일 없음 (의견마감일 없음).",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The EPA is finalizing an exemption for road and intermodal container transport refrigeration units from hydrofluorocarbon leak repair requirements under the AIM Act.",
+        "The rule becomes effective on January 8, 2027, addressing unintended administrative inclusion of certain transport refrigeration units."
+      ]
+    },
+    {
+      "document_number": "2026-24778",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-07",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review; Extension of Comment Period",
+      "abstract": "On October 29, 2026, the U.S. Environmental Protection Agency (EPA) proposed a rule titled \"Additional Reconsideration Standards of Performance for New, Reconstructed, and Modified Sources and Emissions Guidelines for Existing Sources: Oil and Natural Gas Sector Climate Review.\" The EPA announced a public hearing for November 16, 2026, and set December 16, 2026, as the deadline for submitting public comments. Due to significant public interest in the proposed rule, the EPA offered an additional day of public hearing on November 17, 2026. Accordingly, to provide interested parties with 30 days to provide comment following the conclusion of the public hearing, the EPA is extending the public comment period for this proposed rule, which was scheduled to close on December 16, 2026. The comment period will now end on December 18, 2026.",
+      "comments_close_on": "2026-12-18",
+      "effective_on": "2026-10-29",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24778/additional-reconsideration-standards-of-performance-for-new-reconstructed-and-modified-sources-and",
+      "significant": true,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "LOW",
+      "title_ko": "석유 및 천연가스 부문 기후 검토: 추가 재고찰 성과 기준 및 배출 가이드라인 관련 의견 제출 기간 연장",
+      "summary_ko": [
+        "미국 환경보호청(EPA)은 석유 및 천연가스 부문 기후 검토에 관한 추가 재고찰 제안 규칙의 공청회 이후 의견 마감일을 연장함",
+        "시행일: 2026년 10월 29일 / 의견마감일: 2026년 12월 18일",
+        "한국 제조·진출 기업 실무 체크포인트: 본 규정은 주로 석유 및 천연가스 부문을 대상으로 하므로, 직접 영향이 불명확하면 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The EPA is extending the public comment period for the proposed rule on standards of performance and emissions guidelines for the oil and natural gas sector.",
+        "Effective Date: October 29, 2026; Comments Close On: December 18, 2026."
+      ]
+    },
+    {
+      "document_number": "2026-24731",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-07",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Kentucky; Approval of State Plans for Designated Facilities and Pollutants; Control of Emissions From Existing Municipal Solid Waste Landfills",
+      "abstract": "The U.S. Environmental Protection Agency (EPA or Agency) is approving a Clean Air Act (CAA) section 111(d) State Plan submitted by the Commonwealth of Kentucky (Commonwealth) through the Kentucky Energy and Environment Cabinet (Cabinet) via a letter dated June 11, 2024. The State Plan was submitted to fulfill the requirements of the CAA and is responsive to the EPA's promulgation of Emissions Guidelines (EG) and Compliance Times applicable to existing municipal solid waste (MSW) landfills (hereinafter \"State Plan\" or \"MSW Landfill State Plan\"). The State Plan establishes performance standards and other operating requirements for existing MSW landfills and provides for the implementation and enforcement of those standards and requirements.",
+      "comments_close_on": "",
+      "effective_on": "2027-01-06",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24731/kentucky-approval-of-state-plans-for-designated-facilities-and-pollutants-control-of-emissions-from",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "켄터키주 기존 도시 고형폐기물 매립지 배출가스 통제 주 계획 승인",
+      "summary_ko": [
+        "미국 환경보호청(EPA)은 청정대기법 제111(d)조에 따라 켄터키주가 제출한 기존 도시 고형폐기물 매립지 배출가스 통제 주 계획을 승인함.",
+        "시행일은 2027년 1월 6일이며, 명시된 의견마감일 없음.",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The EPA is approving Kentucky's State Plan under Clean Air Act section 111(d) to control emissions from existing municipal solid waste landfills.",
+        "The rule becomes effective on January 6, 2027, with no comment deadline specified."
+      ]
+    },
+    {
+      "document_number": "2026-24726",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-07",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Certain Existing Chemicals; Request To Submit Unpublished Health and Safety Data Under the Toxic Substances Control ACT (TSCA); Revision to Regulation",
+      "abstract": "The U.S. Environmental Protection Agency (EPA or Agency) is proposing amendments to the Toxic Substances Control Act (TSCA) Health and Safety Data Reporting rule. This rule requires manufacturers (including importers) of 16 specified chemical substances to submit lists and copies of certain unpublished health and safety studies to EPA. The proposed amendments would incorporate exemptions and other modifications to the scope of the reporting regulation while ensuring that EPA receives the information most useful to activities such as conducting prioritization, risk evaluation, and risk management pursuant to TSCA and reducing burden on manufacturers (including importers) of these 16 chemical substances.",
+      "comments_close_on": "2027-01-06",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/07/2026-24726/certain-existing-chemicals-request-to-submit-unpublished-health-and-safety-data-under-the-toxic",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor",
+        "power_electrical",
+        "auto_ev_parts"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "유해물질통제법(TSCA) 건강 및 안전 데이터 보고 규정 개정안 발표",
+      "summary_ko": [
+        "미국 환경보호청(EPA)은 16개 지정 화학물질 제조·수입업자에 대해 미발표 건강 및 안전 연구 자료의 제출을 의무화하는 TSCA 보고 규정 개정안을 제안함.",
+        "의견마감일은 2027년 1월 6일이며, 시행일은 원문에 명시되지 않음.",
+        "해당 16개 화학물질을 다루는 한국 제조·진출 기업은 면제 조항 및 보고 범위 변경 사항을 확인하고 규정 준수를 검토할 필요가 있음."
+      ],
+      "summary_en": [
+        "The EPA is proposing amendments to the TSCA Health and Safety Data Reporting rule requiring manufacturers and importers of 16 specified chemicals to submit unpublished health and safety studies.",
+        "Comments close on January 6, 2027, with no effective date specified in the notice."
+      ]
+    },
+    {
+      "document_number": "2026-24609",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-04",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Water Quality Standards To Protect Human Health in Florida",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is finalizing new and revised human health criteria (HHC) for certain toxic pollutants in Florida. These new and revised HHC are intended to protect the health of Floridians by improving the quality of the surface waters used as drinking water sources and from which they fish.",
+      "comments_close_on": "",
+      "effective_on": "2027-01-04",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/04/2026-24609/water-quality-standards-to-protect-human-health-in-florida",
+      "significant": true,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "플로리다주 인류 건강 보호를 위한 수질 기준 최종 규정",
+      "summary_ko": [
+        "미국 환경청(EPA)은 플로리다주의 음용수 및 어업용 지표수 수질 개선을 위해 특정 독성 오염물질에 대한 새로운 인류 건강 기준(HHC)을 최종 확정함",
+        "시행일: 2027년 1월 4일, 의견마감일: 명시된 시행일·마감일 없음 (의견마감일 기준일 없음)",
+        "한국 제조·진출 기업 실무 체크포인트: 본 규정은 플로리다주 수질 기준에 관한 것으로, 직접적인 영향이 불명확하므로 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The EPA is finalizing new and revised human health criteria (HHC) for certain toxic pollutants in Florida to protect surface waters used for drinking and fishing.",
+        "The rule becomes effective on January 4, 2027, with no comment deadline specified."
+      ]
+    },
+    {
+      "document_number": "2026-24082",
+      "target_agency": "EPA",
+      "publication_date": "2026-11-27",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Significant New Use Rule on a Chemical Substance (P-24-195)",
+      "abstract": "EPA is proposing a significant new use rule (SNUR) under the Toxic Substances Control Act (TSCA) for a chemical substance that was the subject of a premanufacture notice (PMN) and is also subject to an Order issued by EPA pursuant to TSCA. The SNUR requires persons to notify EPA at least 90 days before commencing the manufacture (defined by statute to include import) or processing of this chemical substance for an activity that is designated as a significant new use in the SNUR. The required notification initiates EPA's evaluation of the conditions of that use for that chemical substance. In addition, the manufacture or processing for the significant new use may not commence until EPA has conducted a review of the required notification; made an appropriate determination regarding that notification; and taken such actions as required by that determination.",
+      "comments_close_on": "2026-12-28",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24082/significant-new-use-rule-on-a-chemical-substance-p-24-195",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor",
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "화학물질 관리법(TSCA)에 따른 특정 화학물질 중요 신설 용도 규칙(SNUR) 제안 공고",
+      "summary_ko": [
+        "EPA는 사전제조신고(PMN) 대상이었던 특정 화학물질에 대해 유해물질관리법(TSCA) 상의 중요 신설 용도 규칙(SNUR) 제안을 공고함.",
+        "시행일 명시되지 않음, 의견마감일은 2026년 12월 28일",
+        "미국으로 화학물질이나 관련 부품을 수출·제조하는 한국 기업은 90일 전 사전 통지 의무 등 규제 영향 여부 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The EPA is proposing a significant new use rule (SNUR) under TSCA requiring 90-day advance notification for the manufacture or processing of a specific chemical substance for designated significant new uses.",
+        "No effective date is specified, and comments are due by December 28, 2026."
+      ]
+    },
+    {
+      "document_number": "2026-24080",
+      "target_agency": "EPA",
+      "publication_date": "2026-11-27",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Reducing Complexity in Management of Leather Waste",
+      "abstract": "EPA is proposing to revise the regulations defining solid wastes that are not hazardous wastes by adding a new exclusion. The proposed revision specifies that leather articles used as personal protective equipment are not hazardous wastes when discarded, if they meet the same standards applicable to the currently excluded waste scrap leather from various leather product manufacturing industries.",
+      "comments_close_on": "2027-01-26",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24080/reducing-complexity-in-management-of-leather-waste",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "가죽 폐기물 관리의 복잡성 완화 제안",
+      "summary_ko": [
+        "EPA는 개인 보호 장비로 사용되는 가죽 제품이 폐기 시 특정 기준을 충족할 경우 유해 폐기물에서 제외하는 개정안을 제안함",
+        "시행일 명시된 시행일·마감일 없음 (의견마감일: 2027년 1월 26일)",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The EPA is proposing to revise regulations to exclude certain discarded leather personal protective equipment from being classified as hazardous waste.",
+        "No effective date is specified, and comments are due by January 26, 2027."
+      ]
+    },
+    {
       "publication_date": "2026-11-25",
       "type": "Rule",
       "agencies": [
@@ -204,6 +494,36 @@
       "summary_en": [
         "The Bureau of Industry and Security is amending the Export Administration Regulations by adding 7 entities to the Entity List under Malaysia, Singapore, and Thailand.",
         "The effective date is November 23, 2026, and there is no comment close date provided."
+      ]
+    },
+    {
+      "document_number": "2026-23999",
+      "target_agency": "BIS",
+      "publication_date": "2026-11-25",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Additions to the Entity List",
+      "abstract": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 7 entities to the Entity List, under the destinations of Malaysia, Singapore, and Thailand. These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States.",
+      "comments_close_on": "",
+      "effective_on": "2026-11-23",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "상무부 산업안보국, 수출관리규정(EAR) 엔티티 리스트에 말레이시아·싱가포르·태국 내 7개 기업 추가",
+      "summary_ko": [
+        "미국 상무부 산업안보국(BIS)은 국가 안보 및 외교 정책 이익에 반하는 활동을 한 7개 기업을 수출관리규정(EAR)의 엔티티 리스트에 추가함.",
+        "시행일: 2026년 11월 23일, 의견마감일: 명시된 시행일·마감일 없음",
+        "해당 국가에 진출하거나 공급망을 연계한 한국 제조·진출 기업은 대상 기업과의 거래 제한 여부 확인 등 실무 점검 필요"
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security (BIS) added 7 entities in Malaysia, Singapore, and Thailand to the Entity List under the Export Administration Regulations (EAR).",
+        "The rule took effect on November 23, 2026, with no specific comment deadline provided."
       ]
     },
     {
@@ -234,6 +554,264 @@
       ]
     },
     {
+      "document_number": "2026-23529",
+      "target_agency": "BIS",
+      "publication_date": "2026-11-19",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Addressing Remote Access to Advanced Semiconductors",
+      "abstract": "In this interim final rule (IFR), the Department of Commerce is establishing new rules to prevent certain foreign actors from leveraging advanced computing power based on U.S. technology to threaten U.S. national security and foreign policy interests. First, this rule establishes new restrictions which will apply for exports, reexports, or transfers (in-country) to overseas data centers that remotely supply significant volumes of compute to companies headquartered in Country Group D:5 or Macau. These restrictions will undermine the ability of companies headquartered in countries of concern from using U.S. advanced Super Intelligence (SI) semiconductors to train advanced SI models. Data centers, foreign foundries, and chip exporters are required to perform robust due diligence on their customers, including any direct or indirect ownership or control by persons in Country Group D:5 or Macau, as part of complying with this new control. The license requirement will not apply to commercial recommender systems, such as those used by online retailers or social media companies, as these functions do not pose the same national security threat. Second, in addition to the current license requirements for advanced semiconductors, a license will be required to export, reexport, or transfer (in-country) advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand, or Brazil (and any additional country designated by the Secretary of Commerce, in consultation with the Secretary of State or the Assistant to the President for National Security Affairs)--countries which present a higher-than-normal risk of diversion. The license requirement for these five countries will not apply to semiconductors destined to companies headquartered in, or whose ultimate parent company is headquartered in, the United States, provided certain reporting requirements are met. Commerce will be actively monitoring for countries that tolerate evasion of this IFR and will consider a range of consequences for such countries, such as import restrictions, new license requirements on advanced semiconductor exports, downgrading the country's status in the U.S. export control regime, and Entity List designations and temporary export prohibitions for foreign persons involved in such activities. Third, this IFR amends the presumptions which front-end chips fabricators and chip packagers face when exporting advanced-node logic chips. These amendments reduce the number of pathways to overcome the presumptions for chip designers located in destinations which face a license requirement for SI chips. This change gives the U.S. government critical oversight over companies headquartered in certain countries that seek to leverage advanced semiconductor production capabilities in third countries. Finally, the IFR formally rescinds the regulations implementing the Biden-era AI Diffusion Rule. The AI Diffusion Rule has never been enforced. The regulatory changes in this rule formalize the rescission of the AI Diffusion Rule, which the Department of Commerce Bureau of Industry and Security (BIS) announced in May 2025.",
+      "comments_close_on": "2027-01-19",
+      "effective_on": "2026-11-19",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "첨단 반도체 원격 접속 대응에 관한 임시 최종 규칙",
+      "summary_ko": [
+        "미국 상무부는 국가 안보 및 외교 정책 이익을 보호하기 위해 특정 해외 데이터센터 및 고위험 국가로의 첨단 반도체 수출, 재수출, 이전 및 원격 컴퓨팅 제공에 대한 새로운 규제 및 허가 요건을 신설함.",
+        "시행일은 2026년 11월 19일이며, 의견 마감일은 2027년 1월 19일임.",
+        "한국 제조 및 진출 기업은 해외 데이터센터 고객사 실사, 우려 국가와의 연계성 검토 및 강화된 반도체 수출 통제 규정 준수를 위한 실무 점검이 필요함."
+      ],
+      "summary_en": [
+        "The Department of Commerce established an interim final rule placing new restrictions and license requirements on exports, reexports, and transfers of advanced semiconductors and remote computing power to certain overseas data centers and high-risk diversion countries.",
+        "The rule takes effect on November 19, 2026, with comments closing on January 19, 2027, introducing strict customer due diligence requirements."
+      ]
+    },
+    {
+      "document_number": "2026-23580",
+      "target_agency": "EPA",
+      "publication_date": "2026-11-19",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Texas; Control of Emissions From Existing Municipal Solid Waste Landfills",
+      "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is approving the CAA section 111(d) State plan submitted by the State of Texas for sources subject to the Municipal Solid Waste (MSW) Landfills Emission Guidelines (EG). The Texas MSW landfills plan was submitted to fulfill the State's obligations under CAA section 111(d) to implement and enforce the requirements under the MSW Landfills EG. The EPA is approving the State plan and amending the agency regulations in accordance with the requirements of the CAA.",
+      "comments_close_on": "",
+      "effective_on": "2026-12-21",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23580/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants-texas",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "텍사스주 고형 폐기물 매립지 배출가스 관리 주(州) 계획 승인",
+      "summary_ko": [
+        "EPA가 텍사스주의 대기정화법(CAA) 제111조(d)에 따른 도시 고형 폐기물 매립지 배출가스 관리 주 계획을 승인함.",
+        "시행일 2026년 12월 21일 (의견마감일 명시된 시행일·마감일 없음)",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The EPA is approving the Clean Air Act section 111(d) State plan submitted by Texas for controlling emissions from existing municipal solid waste landfills.",
+        "The rule becomes effective on December 21, 2026, with no specific comment deadline mentioned."
+      ]
+    },
+    {
+      "document_number": "2026-22888",
+      "target_agency": "EPA",
+      "publication_date": "2026-11-10",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Modification of Significant New Uses of Certain Chemical Substances (23-1.M)",
+      "abstract": "EPA is amending significant new use rules (SNURs) issued under section 5(a)(2) of the Toxic Substances Control Act (TSCA) for certain chemical substances identified herein, which were the subject of premanufacture notices (PMNs) and significant new use notices (SNUNs). This action amends the SNURs by allowing certain new uses reported in the SNUNs or PMNs without additional notification requirements, modifying the significant new use notification requirements based on the actions and determinations for the SNUN or PMN submissions or based on the examination of new test data or other information, and making technical amendments to several SNURs. EPA is issuing these amendments based on review of new and existing data for the chemical substances.",
+      "comments_close_on": "",
+      "effective_on": "2027-01-11",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22888/modification-of-significant-new-uses-of-certain-chemical-substances-23-1m",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor",
+        "power_electrical",
+        "auto_ev_parts"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "특정 화학물질의 중요 신규 용도 규정(SNUR) 수정",
+      "summary_ko": [
+        "EPA는 유해화학물질관리법(TSCA)에 따라 특정 화학물질의 중요 신규 용도 규정(SNUR)을 수정하여 사전제조신고(PMN) 및 중요신규용도신고(SNUN) 대상 물질의 규제 요건을 변경함.",
+        "시행일 2027년 01월 11일, 명시된 의견마감일 없음",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The EPA is amending significant new use rules (SNURs) under the Toxic Substances Control Act (TSCA) for certain chemical substances based on PMN and SNUN reviews.",
+        "The rule takes effect on January 11, 2027, with no comment deadline specified."
+      ]
+    },
+    {
+      "document_number": "2026-22788",
+      "target_agency": "EPA",
+      "publication_date": "2026-11-09",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "National Emission Standards for Hazardous Air Pollutants: Polyvinyl Chloride and Copolymer Production Reconsideration; New Major Source Process Wastewater Standards",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is finalizing amendments to the national emission standards for hazardous air pollutants (NESHAP) for the Polyvinyl Chloride (PVC) and Copolymer Production source category (\"PVC NESHAP\") under Clean Air Act (CAA) section 112. For new major sources, the EPA is finalizing the removal of the total non-vinyl chloride organic hazardous air pollutant (HAP) process wastewater emission limit and the associated testing, monitoring, recordkeeping, and reporting requirements. The EPA is also finalizing that the new major source vinyl chloride emission limit acts as a surrogate for non-vinyl chloride organic HAP emissions from process wastewater. The EPA is not taking final action on other aspects of the reconsideration proposal at this time.",
+      "comments_close_on": "",
+      "effective_on": "2026-11-09",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22788/national-emission-standards-for-hazardous-air-pollutants-polyvinyl-chloride-and-copolymer-production",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "폴리염화비닐(PVC) 및 공중합체 생산 시설 유해대기오염물질 국가배출기준(NESHAP) 개정 최종 규칙",
+      "summary_ko": [
+        "EPA는 신규 대형 배출원의 PVC 및 공중합체 생산 공정 폐수 내 총 비염화비닐 유기 유해대기오염물질(HAP) 배출 제한 및 관련 요건을 삭제함",
+        "시행일 2026-11-09, 의견마감일 명시된 시행일·마감일 없음",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The EPA finalized amendments removing total non-vinyl chloride organic HAP process wastewater emission limits and testing requirements for new major PVC and copolymer production sources.",
+        "The rule takes effect on November 9, 2026, using the vinyl chloride emission limit as a surrogate for process wastewater HAP emissions."
+      ]
+    },
+    {
+      "document_number": "2026-22585",
+      "target_agency": "EPA",
+      "publication_date": "2026-11-05",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Approval and Promulgation of State Plans for Designated Facilities and Pollutants; Arizona; Control of Emissions From Existing Municipal Solid Waste Landfills",
+      "abstract": "The Environmental Protection Agency (EPA) is proposing to approve a State plan submitted by the Maricopa County Air Quality Department (MCAQD). This plan pertains to the regulation of landfill gas and its components from existing municipal solid waste (MSW) landfills. Maricopa's county plan was submitted in response to the EPA's promulgation of Emissions Guidelines and Compliance Times for MSW landfills. This action is being taken under the Clean Air Act (CAA).",
+      "comments_close_on": "2026-12-07",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22585/approval-and-promulgation-of-state-plans-for-designated-facilities-and-pollutants-arizona-control-of",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "애리조นา주 매립지 배출가스 주정부 계획 승인 제안",
+      "summary_ko": [
+        "EPA는 애리조나주 마리카파 카운티의 기존 도시 고형폐기물 매립지 배출가스 제어를 위한 주정부 계획 승인을 제안함",
+        "시행일 명시된 시행일·마감일 없음 / 의견마감일 2026-12-07",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The EPA is proposing to approve a State plan submitted by Maricopa County, Arizona, for controlling emissions from existing municipal solid waste landfills.",
+        "No effective date is specified, and public comments are due by December 7, 2026."
+      ]
+    },
+    {
+      "document_number": "2026-20517",
+      "target_agency": "DOE",
+      "publication_date": "2026-10-07",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Energy Conservation Program: Test Procedures for Commercial Warm Air Furnaces",
+      "abstract": "The Department of Energy (\"DOE\" or \"the Department\") is withdrawing the test procedure for commercial warm air furnaces adopted under the Energy Policy and Conservation Act, specifically appendix B, \"Uniform Test Method for Measurement of the Energy Efficiency of Commercial Warm Air Furnaces (Thermal Efficiency Two).\" Upon reconsideration, DOE has determined that appendix B would have an uncertain increase in representativeness that does not outweigh the likely increase in burden. DOE has also determined that withdrawing the appendix B test procedure would be consistent with the proposed Process Rule, which states that for certain categories of equipment, including CWAFs, DOE will adopt the industry test procedure, as contemplated by EPCA, except in very limited circumstances. Commercial warm air furnaces will continue to be subject to the testing requirements of appendix A, \"Uniform Test Method for Measurement of the Energy Efficiency of Commercial Warm Air Furnaces (Thermal Efficiency).\"",
+      "comments_close_on": "",
+      "effective_on": "2026-12-07",
+      "html_url": "https://www.federalregister.gov/documents/2026/10/07/2026-20517/energy-conservation-program-test-procedures-for-commercial-warm-air-furnaces",
+      "significant": false,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "MEDIUM",
+      "title_ko": "에너지보존 프로그램: 상업용 온풍기 시험절차 철회",
+      "summary_ko": [
+        "에너지부(DOE)는 상업용 온풍기(CWAF)에 대한 특정 시험절차(부록 B)를 철회하며, 기존 부록 A에 따른 시험 요구사항은 계속 유지됨.",
+        "시행일: 2026년 12월 7일 / 의견마감일: 명시된 시행일·마감일 없음",
+        "해당 상업용 난방 설비를 미국에 수출하거나 제조하는 한국 기업은 개정된 시험절차 적용 여부 확인 권고"
+      ],
+      "summary_en": [
+        "The Department of Energy is withdrawing appendix B, the alternative test procedure for measuring the energy efficiency of commercial warm air furnaces, while keeping appendix A requirements in place.",
+        "The rule takes effect on December 7, 2026, with no separate comment deadline specified."
+      ]
+    },
+    {
+      "document_number": "2026-19537",
+      "target_agency": "BIS",
+      "publication_date": "2026-09-24",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Measures To Restrict Stockpiling of Polysilicon and Polysilicon Derivatives Under Proclamation 11052",
+      "abstract": "On August 6, 2026, the President issued Proclamation 11052, \"Adjusting Imports of Polysilicon and Its Derivatives Into the United States\" (Proclamation 11052), ordering the Secretary of Commerce (Secretary) to take action to restrict imports by a company if he determines the company is stockpiling polysilicon or polysilicon derivatives (Polysilicon Products) in advance of import adjustments that will be effective on December 4, 2026. The Bureau of Industry and Security (BIS), in this temporary final rule (TFR), announces the criteria and process it will use to monitor existing companies for evidence of stockpiling, limit a newly established importer's ability to stockpile, and subject companies that are stockpiling to an import prohibition if necessary. This TFR also establishes the process for such companies to obtain a waiver from any import prohibitions imposed pursuant to this rule, and imposes certain import limitations on new importers that register with U.S. Customs and Border Protection (CBP) on or after August 6, 2026.",
+      "comments_close_on": "",
+      "effective_on": "2026-09-22",
+      "html_url": "https://www.federalregister.gov/documents/2026/09/24/2026-19537/measures-to-restrict-stockpiling-of-polysilicon-and-polysilicon-derivatives-under-proclamation-11052",
+      "significant": false,
+      "industry_tags": [
+        "power_electrical",
+        "semiconductor"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "폴리실리콘 및 관련 파생상품의 사재기 제한 조치 임시 최종 규칙",
+      "summary_ko": [
+        "상무부 산업안보국(BIS)이 폴리실리콘 및 파생상품의 사재기를 모니터링하고 신규 수입업자의 사재기를 제한하며 수입 금지 조치 및 면제 절차를 수립함",
+        "시행일 2026년 9월 22일, 의견마감일 명시된 시행일·마감일 없음",
+        "미국 내 폴리실리콘 관련 수입 및 공급망을 운영하는 한국 기업은 사재기 규제 기준 및 수입 제한 조치에 대한 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security (BIS) issued a temporary final rule to monitor and restrict the stockpiling of polysilicon and polysilicon derivatives pursuant to Presidential Proclamation 11052.",
+        "The rule takes effect on September 22, 2026, establishing criteria to limit stockpiling by new importers, impose import prohibitions if necessary, and provide a waiver process."
+      ]
+    },
+    {
+      "document_number": "2026-19154",
+      "target_agency": "DOE",
+      "publication_date": "2026-09-18",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Energy Conservation Program: Energy Conservation Standards for Manufactured Housing",
+      "abstract": "In this notification, the U.S. Department of Energy (\"DOE\" or \"the Department\") is providing notice that the Department's Energy Conservation Standards for Manufactured Housing final rule published in the Federal Register on May 31, 2022, has no legal effect in light of the enactment of the 21st Century ROAD to Housing Act (\"ROAD Act\").",
+      "comments_close_on": "",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/09/18/2026-19154/energy-conservation-program-energy-conservation-standards-for-manufactured-housing",
+      "significant": true,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "LOW",
+      "title_ko": "제조식 주택에 대한 에너지보존기준 최종규칙 법적 효력 상실 알림",
+      "summary_ko": [
+        "미국 에너지부(DOE)는 '21세기 주택 도로법(ROAD Act)' 제정에 따라 2022년 5월 31일 발표된 제조식 주택 에너지보존기준 최종규칙이 법적 효력이 없음을 고지함",
+        "시행일 및 의견마감일 (원문에 없으면 '명시된 시행일·마감일 없음')",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The U.S. Department of Energy announced that the final rule on Energy Conservation Standards for Manufactured Housing has no legal effect due to the enactment of the ROAD Act.",
+        "No specific implementation date or comment deadline is mentioned in the abstract, and direct impact on industrial manufacturing remains unclear; review the original text if needed."
+      ]
+    },
+    {
+      "document_number": "2026-17872",
+      "target_agency": "DOE",
+      "publication_date": "2026-09-01",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Rescission of Production Incentives for Cellulosic Biofuels",
+      "abstract": "The Office of Critical Minerals and Energy Innovation (formerly Office of Energy Efficiency and Renewable Energy) of the Department of Energy (DOE) is publishing a final rule to rescind the regulatory framework for production incentives for cellulosic biofuels, eliminating an inactive regulatory framework.",
+      "comments_close_on": "",
+      "effective_on": "2026-10-01",
+      "html_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17872/rescission-of-production-incentives-for-cellulosic-biofuels",
+      "significant": true,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "셀룰로오스 바이오연료 생산 인센티브 규제 철폐 최종 규칙",
+      "summary_ko": [
+        "미국 에너지부(DOE)가 비활성 상태인 셀룰로오스 바이오연료 생산 인센티브 규제 프레임워크를 철폐하는 최종 규칙을 발표함.",
+        "시행일 2026년 10월 1일, 의견마감일 명시된 시행일·마감일 없음",
+        "한국 제조·진출 기업에 대한 직접 영향이 불명확하면 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The Department of Energy is publishing a final rule to rescind the inactive regulatory framework for production incentives for cellulosic biofuels.",
+        "The rule takes effect on October 1, 2026, with no specific comment deadline mentioned."
+      ]
+    },
+    {
       "publication_date": "2026-08-31",
       "type": "Rule",
       "agencies": [
@@ -258,6 +836,246 @@
       "summary_en": [
         "The Department of Labor is rescinding the regulations that established formal procedures for coordination of enforcement activities among the WHD, OSHA, and ETA with respect to migrant and seasonal farmworkers.",
         "The effective date is September 30, 2026, and there is no comments close date. Direct impact on target manufacturing industries cannot be determined from this document alone."
+      ]
+    },
+    {
+      "document_number": "2026-17726",
+      "target_agency": "OSHA",
+      "publication_date": "2026-08-31",
+      "type": "Rule",
+      "agencies": [
+        "Labor Department",
+        "Employment and Training Administration",
+        "Wage and Hour Division",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Rescission of Coordinated Enforcement Regulations",
+      "abstract": "The Department of Labor (Department) is rescinding the regulations that established formal procedures for coordination of enforcement activities among the Wage and Hour Division (WHD), Occupational Safety and Health Administration (OSHA), and Employment and Training Administration (ETA) with respect to migrant and seasonal farmworkers. The Department is rescinding these regulations because they are obsolete, no longer reflect the Department's organizational structure or operational practices, and are not needed for effective coordination among the relevant component agencies. This action will remove unnecessary regulatory burden and align the Department's enforcement strategy with modern, effective, and flexible coordination models already in use.",
+      "comments_close_on": "",
+      "effective_on": "2026-09-30",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/31/2026-17726/rescission-of-coordinated-enforcement-regulations",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "계절 근로자 관련 공동 집행 규정 폐지",
+      "summary_ko": [
+        "노동부가 계절 및 이주 농업 근로자에 대한 기관 간(WHD, OSHA, ETA) 공식 집행 조정 절차 규정을 폐지함.",
+        "시행일: 2026년 09월 30일 / 의견마감일: 명시된 시행일·마감일 없음",
+        "한국 제조·진출 기업 실무 체크포인트: 본 규정 폐지는 농업 노동자 관련 절차에 국한되므로, 제조업 및 첨단산업 분야에 미치는 직접 영향이 불명확하면 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The Department of Labor is rescinding obsolete regulations regarding coordinated enforcement activities among the Wage and Hour Division, OSHA, and ETA concerning migrant and seasonal farmworkers.",
+        "The rule becomes effective on September 30, 2026, with no comment period specified, removing unnecessary regulatory burdens for these specific agency procedures."
+      ]
+    },
+    {
+      "document_number": "C1-2026-16628",
+      "target_agency": "BIS",
+      "publication_date": "2026-08-28",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Streamlining Export Controls for Drone Exports",
+      "abstract": "",
+      "comments_close_on": "",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/28/C1-2026-16628/streamlining-export-controls-for-drone-exports",
+      "significant": false,
+      "industry_tags": [
+        "robotics_machinery",
+        "auto_ev_parts"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "드론 수출을 위한 수출 통제 간소화",
+      "summary_ko": [
+        "상무부 산업안보국(BIS)이 드론 수출에 대한 수출 통제 절차를 간소화하는 규정을 발표함.",
+        "시행일 및 의견마감일 (원문에 없으면 '명시된 시행일·마감일 없음')",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security under the Commerce Department issued a rule to streamline export controls for drone exports.",
+        "Effective dates and comment deadlines are not specified in the metadata; direct operational impact requires reviewing the original text."
+      ]
+    },
+    {
+      "document_number": "2026-17381",
+      "target_agency": "DOE",
+      "publication_date": "2026-08-26",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+      "abstract": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance,\" published on May 16, 2025.",
+      "comments_close_on": "",
+      "effective_on": "2025-05-16",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/26/2026-17381/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
+      "significant": true,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "미국 에너지부(DOE) 소수계 기업 대출 관련 규정 철회 규칙의 시행일 연장",
+      "summary_ko": [
+        "미국 에너지부(DOE)는 소수계 사업자 대상 대출 관련 규정을 철회하는 직접 최종 규칙의 시행일을 연장함.",
+        "시행일 2025-05-16, 의견마감일 명시된 시행일·마감일 없음",
+        "한국 제조·진출 기업에 대한 직접적인 영향이 불명확하므로 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The U.S. Department of Energy is further extending the effective date of the direct final rule rescinding regulations for loans for minority business enterprises.",
+        "The effective date is May 16, 2025, with no comments closing date specified in the metadata."
+      ]
+    },
+    {
+      "document_number": "2026-17231",
+      "target_agency": "BIS",
+      "publication_date": "2026-08-24",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Revisions to the Entity List",
+      "abstract": "In this rule, the Bureau of Industry and Security (BIS) revises the Export Administration Regulations (EAR) by removing two addresses associated with Arrow Electronics (Hong Kong) Co., Ltd. from the Entity List under the destination of China, People's Republic of (China). This determination follows the removal from the Entity List of Arrow China Electronics Trading Co., Ltd., and the removal of six aliases for Arrow Electronics (Hong Kong) Co., Ltd. in November 2025.",
+      "comments_close_on": "",
+      "effective_on": "2026-08-21",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/24/2026-17231/revisions-to-the-entity-list",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "수출관리규정(EAR) 엔티티 리스트 내 애로 일렉트로닉스 관련 주소 삭제",
+      "summary_ko": [
+        "상무부 산업안보국(BIS)이 수출관리규정(EAR)의 엔티티 리스트에서 중국 내 애로 일렉트로닉스(홍콩) 관련 2개 주소를 삭제함.",
+        "시행일: 2026년 8월 21일 / 의견마감일: 명시된 시행일·마감일 없음",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security (BIS) revised the Export Administration Regulations (EAR) by removing two addresses associated with Arrow Electronics (Hong Kong) Co., Ltd. from the Entity List for China.",
+        "The rule took effect on August 21, 2026, with no specific comment deadline mentioned."
+      ]
+    },
+    {
+      "document_number": "2026-17230",
+      "target_agency": "BIS",
+      "publication_date": "2026-08-24",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Removal From the Entity List",
+      "abstract": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by removing one entity from the Entity List under the destination of Turkey.",
+      "comments_close_on": "",
+      "effective_on": "2026-08-21",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/24/2026-17230/removal-from-the-entity-list",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor"
+      ],
+      "relevance": "LOW",
+      "title_ko": "수출관리규정(EAR) 엔티티 리스트에서 터키 소재 1개 기관 제외",
+      "summary_ko": [
+        "상무부 산업안보국(BIS)이 수출관리규정(EAR)의 엔티티 리스트에서 터키 소재 1개 기관을 삭제함",
+        "시행일: 2026-08-21 / 의견마감일: 명시된 시행일·마감일 없음",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by removing one entity from Turkey from the Entity List.",
+        "Effective date is August 21, 2026, with no specific comment deadline mentioned."
+      ]
+    },
+    {
+      "document_number": "2026-17108",
+      "target_agency": "DOE",
+      "publication_date": "2026-08-21",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Homeland Security Department",
+        "Energy Department",
+        "U.S. Customs and Border Protection"
+      ],
+      "title": "Withdrawal of International Airport Designation of Chalk Seaplane Base",
+      "abstract": "U.S. Customs and Border Protection (CBP) is proposing to withdraw the international airport designation of Chalk Seaplane Base, now operating as Miami Seaplane Base. This proposal is based on evidence that the facility at this location has not been in compliance with CBP regulatory and security standards and the amount of business clearing through the airport does not justify continued maintenance of inspection equipment and personnel. The proposed change is part of CBP's continued efforts to use its personnel, facilities, and resources more efficiently and to provide better service to carriers, importers, and the public.",
+      "comments_close_on": "2026-10-20",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/21/2026-17108/withdrawal-of-international-airport-designation-of-chalk-seaplane-base",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "초크 수상비행장 국제공항 지정 철회 제안",
+      "summary_ko": [
+        "미국 관세국경보호청(CBP)은 규정 및 보안 기준 미준수와 물동량 부족을 이유로 마이애미 수상비행장으로 운영 중인 초크 수상비행장의 국제공항 지정 철회를 제안함.",
+        "의견마감일은 2026년 10월 20일이며, 시행일은 명시된 시행일·마감일 없음 (의견마감일 제외).",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "U.S. Customs and Border Protection is proposing to withdraw the international airport designation of Chalk Seaplane Base, operating as Miami Seaplane Base, due to non-compliance with standards and low business volume.",
+        "Comments close on October 20, 2026, with no effective date specified in the notice."
+      ]
+    },
+    {
+      "document_number": "2026-16628",
+      "target_agency": "BIS",
+      "publication_date": "2026-08-14",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Streamlining Export Controls for Drone Exports",
+      "abstract": "The Bureau of Industry and Security (BIS) is easing export controls on certain Unmanned Aerial Vehicles (UAVs or drones) and related parts, components, accessories, attachments, technology, and software under the Export Administration Regulations (EAR). Specifically, this rule: eliminates wind gust tolerance as a parameter for determining UAV controls under the EAR; increases the threshold for national security controls on certain UAVs from an endurance of 30 minutes to an endurance of 3 hours; makes conforming changes to remove national security controls on software and technology associated with UAVs with an endurance less than 3 hours; maintains military end-use and end-user controls on those lower endurance drones and associated software and technology; clarifies Commerce Control List (CCL) controls for certain UAVs specially designed for military use; and removes national security controls on certain specially designed parts, components, accessories, and attachments for such UAVs as they do not provide any significant military or intelligence capabilities.",
+      "comments_close_on": "",
+      "effective_on": "2026-08-13",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/14/2026-16628/streamlining-export-controls-for-drone-exports",
+      "significant": false,
+      "industry_tags": [
+        "robotics_machinery",
+        "auto_ev_parts"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "무인항공기(드론) 수출 통제 완화 규칙",
+      "summary_ko": [
+        "상무부 산업안보국(BIS)이 특정 무인항공기(드론) 및 관련 부품, 소프트웨어 등에 대한 수출 통제를 완화함",
+        "시행일: 2026년 8월 13일 (의견마감일 명시된 마감일 없음)",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security is easing export controls on certain unmanned aerial vehicles and related components by eliminating wind gust tolerance and raising the national security control endurance threshold from 30 minutes to 3 hours.",
+        "The rule took effect on August 13, 2026, while maintaining military end-use and end-user controls on lower endurance drones."
+      ]
+    },
+    {
+      "document_number": "2026-16078",
+      "target_agency": "BIS",
+      "publication_date": "2026-08-06",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials",
+      "abstract": "The Bureau of Industry and Security (\"BIS\") is publishing this temporary final rule to restrict the exportation of black mass and tungsten waste and scrap without a license. Specifically, as of August 27, 2026, U.S. persons engaged in the sale of black mass and tungsten waste and scrap must allocate 100 percent of monthly sales to U.S. persons, unless an adjustment or exception is obtained in advance from BIS. This action is taken pursuant to section 101 of the Defense Production Act of 1950, as amended (\"DPA\" or the \"Act\"), the Defense Priorities and Allocations System (15 CFR part 700) and Presidential Determination Pursuant to Section 101 of the Defense Production Act of 1950, as Amended, on Recoverable Critical Minerals and Materials, dated July 30, 2026 (\"DPA Determination on Recoverable CMMs\"), in which the President authorized the Department of Commerce (\"Commerce\") to address the scarcity of recoverable critical minerals and materials (\"CMMs\"). BIS invites the public to submit comments on whether any additional sales requirements are necessary or appropriate to promote the national defense.",
+      "comments_close_on": "2026-11-04",
+      "effective_on": "2026-08-27",
+      "html_url": "https://www.federalregister.gov/documents/2026/08/06/2026-16078/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+      "significant": false,
+      "industry_tags": [
+        "auto_ev_parts",
+        "semiconductor",
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "회수 가능한 핵심 광물 및 자원에 대한 DPAS 지침 할당 명령 및 추가 요건",
+      "summary_ko": [
+        "미국 상무부 산업안보국(BIS)은 허가 없이 블랙 매스, 텅스텐 폐기물 및 스크랩의 수출을 제한하는 임시 최종 규칙을 발표함.",
+        "시행일은 2026년 8월 27일이며, 의견마감일은 2026년 11월 4일임.",
+        "미국 내 블랙 매스 및 텅스텐 폐기물 판매자는 월간 판매량의 100%를 미국 내 주체에 할당해야 하므로 관련 공급망 점검 및 원문 확인이 권장됨."
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security (BIS) restricts the exportation of black mass and tungsten waste and scrap without a license, requiring U.S. persons to allocate 100 percent of monthly sales to U.S. persons unless an adjustment or exception is obtained.",
+        "The rule becomes effective on August 27, 2026, with public comments closing on November 4, 2026, and directly impacts the supply chain of critical minerals and materials under the Defense Production Act."
       ]
     },
     {
@@ -286,6 +1104,93 @@
       ]
     },
     {
+      "document_number": "2026-15227",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-28",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Benzene",
+      "abstract": "OSHA is providing an additional comment period to allow interested persons to comment on OSHA's proposal to revise the Benzene standard. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-27",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/28/2026-15227/benzene",
+      "significant": false,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "벤젠 표준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "노동부 직업안전보건청(OSHA)이 벤젠 표준 개정안에 대한 추가 공개 의견 수렴 기간을 30일간 운영함.",
+        "시행일 명시된 시행일·마감일 없음 / 의견마감일 2026-08-27",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "OSHA is reopening the rulemaking record to provide an additional 30-day comment period on the proposed revision to the Benzene standard.",
+        "No effective date is specified, and public comments close on August 27, 2026."
+      ]
+    },
+    {
+      "document_number": "2026-15211",
+      "target_agency": "DOE",
+      "publication_date": "2026-07-28",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Energy Conservation Program: Procedures, Interpretations, and Policies for Consideration of New or Revised Energy Conservation Standards and Test Procedures for Consumer Products and Certain Commercial/Industrial Equipment; Extension of Public Comment Period",
+      "abstract": "On July 7, 2026, the U.S. Department of Energy (\"DOE\") published in the Federal Register a notice of proposed rulemaking (\"NOPR\") and announcement of webinar proposing to update the Department's current rulemaking methodology titled, \"Procedures, Interpretations, and Policies for Consideration of New or Revised Energy Conservation Standards and Test Procedures for Consumer Products and Certain Commercial/Industrial Equipment.\" The notice provided an opportunity for submitting written comments by August 6, 2026. On July 13, 2026, DOE received a joint request from multiple trade organizations to extend the public comment period to September 8, 2026. DOE has reviewed this request and is granting a 15-day extension of the public comment period so as to allow public comments to be submitted until August 21, 2026.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "2026-07-07",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/28/2026-15211/energy-conservation-program-procedures-interpretations-and-policies-for-consideration-of-new-or",
+      "significant": true,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "에너지부(DOE): 소비자 제품 및 상업용·산업용 장비 에너지 보존 표준 및 시험 절차 관련 규칙 제정 절차 공청회 의견 마감일 연장",
+      "summary_ko": [
+        "미국 에너지부(DOE)는 소비자 제품 및 특정 상업용·산업용 장비의 에너지 보존 표준 및 시험 절차 규칙 제정 방법론 업데이트에 대한 의견 수렴 기간을 연장함.",
+        "의견마감일: 2026년 8월 21일 (시행일: 원문 미기재 또는 해당 없음)",
+        "미국 내 상업용 및 산업용 전력·전기 장비를 공급하는 한국 제조기업은 에너지 효율 표준 개정 동향을 모니터링하고 필요시 의견을 제출할 것을 권고함."
+      ],
+      "summary_en": [
+        "The U.S. Department of Energy (DOE) is extending the public comment period by 15 days to August 21, 2026, regarding proposed updates to rulemaking methodologies for consumer products and certain commercial and industrial equipment energy conservation standards.",
+        "Comments are due by August 21, 2026, following a joint request from trade organizations for an extension."
+      ]
+    },
+    {
+      "document_number": "2026-14942",
+      "target_agency": "BIS",
+      "publication_date": "2026-07-23",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Implementation of EAR Export Controls on Silencers, Mufflers, and Sound Suppressors; and Other Firearms Related Changes",
+      "abstract": "The Department of Commerce (Commerce), Bureau of Industry and Security (BIS) is revising the Export Administration Regulations (EAR) and the Commerce Control List (CCL) to appropriately control certain silencers, mufflers, and sound suppressors (sound suppressors) that will no longer be described on the International Traffic in Arms Regulations U.S. Munitions List (USML). This interim final rule (IFR) complements a Department of State interim final rule published elsewhere in this issue of the Federal Register (International Traffic in Arms Regulations: USML Category I Firearm Suppressors (1400-AG11) (State IFR)). This transfer of jurisdiction will reduce the regulatory burden on exports of sound suppressors. This IFR also revises the EAR to allow firearms and related items to be temporarily exported and reexported under a license exception as tools of trade, thereby relieving exporters of the regulatory burden of applying for authorization. Finally, this IFR clarifies which items fall within the scope of the EAR's entry clearance requirements for a temporary import.",
+      "comments_close_on": "2026-08-24",
+      "effective_on": "2026-11-20",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/23/2026-14942/implementation-of-ear-export-controls-on-silencers-mufflers-and-sound-suppressors-and-other-firearms",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "소음기 및 총기 관련 품목에 대한 수출관리규정(EAR) 통제 시행",
+      "summary_ko": [
+        "미국 상무부 산업안보국(BIS)이 국제무기거래규정(USML)에서 이관되는 특정 소음기 및 총기 관련 품목을 수출관리규정(EAR) 및 상무부 통제 목록(CCL)에 반영하여 통제함.",
+        "시행일: 2026년 11월 20일, 의견마감일: 2026년 8월 24일",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security is revising the Export Administration Regulations and Commerce Control List to control sound suppressors transferred from the USML.",
+        "The rule takes effect on November 20, 2026, with public comments closing on August 24, 2026."
+      ]
+    },
+    {
       "publication_date": "2026-07-22",
       "type": "Proposed Rule",
       "agencies": [
@@ -308,6 +1213,431 @@
       "summary_en": [
         "OSHA is reopening the rulemaking record to provide an additional 30-day comment period on the proposed revision to the Methylene Chloride standard.",
         "There is no effective date, comments close on August 21, 2026, and specific obligations for manufacturing enterprises cannot be determined solely from this document."
+      ]
+    },
+    {
+      "document_number": "2026-14854",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Methylene Chloride",
+      "abstract": "OSHA is providing an additional comment period to allow interested people to comment on OSHA's proposal to revise the Methylene Chloride standard. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14854/methylene-chloride",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "MEDIUM",
+      "title_ko": "메틸렌 클로라이드 기준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "OSHA는 메틸렌 클로라이드 기준 개정안에 대한 추가 의견 수렴 기간을 제공하여 공론화 절차를 진행 중입니다.",
+        "시행일은 명시된 시행일·마감일 없음, 의견마감일은 2026년 08월 21일입니다.",
+        "한국 제조·진출 기업 실무 체크포인트: 직접 영향이 불명확하면 원문 확인 권고"
+      ],
+      "summary_en": [
+        "OSHA is reopening the rulemaking record for the Methylene Chloride standard to provide an additional 30-day comment period following review by the Advisory Committee on Construction Safety and Health.",
+        "No effective date is specified, and public comments are due by August 21, 2026."
+      ]
+    },
+    {
+      "document_number": "2026-14853",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Vinyl Chloride",
+      "abstract": "OSHA is providing an additional comment period to allow interested people to comment on OSHA's proposal to revise the Vinyl Chloride standard. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14853/vinyl-chloride",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "MEDIUM",
+      "title_ko": "염화비닐(Vinyl Chloride) 표준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "OSHA가 건설안전보건자문위원회(ACCSH)의 심의 결과에 따라 염화비닐 표준 개정안에 대한 추가 의견 수렴 기간을 부여함",
+        "시행일 명시된 시행일·마감일 없음 / 의견마감일 2026년 8월 21일",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "OSHA is re-opening the rulemaking record to provide an additional 30-day comment period on the proposed revision to the Vinyl Chloride standard following review by the Advisory Committee on Construction Safety and Health.",
+        "Effective date is not specified, and comments are due by August 21, 2026."
+      ]
+    },
+    {
+      "document_number": "2026-14852",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Methylenedianiline",
+      "abstract": "OSHA is providing an additional comment period to allow interested people to comment on OSHA's proposal to revise the Methylenedianiline standards. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14852/methylenedianiline",
+      "significant": false,
+      "industry_tags": [
+        "auto_ev_parts",
+        "power_electrical",
+        "robotics_machinery"
+      ],
+      "relevance": "MEDIUM",
+      "title_ko": "메틸렌디아닐린(MDA) 표준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "노동부 직업안전보건청(OSHA)은 메틸렌디아닐린(MDA) 표준 개정안에 대한 추가 대중 의견 수렴 기간을 30일간 재개방합니다.",
+        "의견마감일은 2026년 8월 21일이며, 시행일은 명시된 시행일·마감일 없음 (제안 규칙 단계).",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "OSHA is reopening the rulemaking record to provide an additional 30-day comment period on the proposed revisions to the Methylenedianiline standards.",
+        "Comments close on August 21, 2026, with the effective date not specified as this is a proposed rule."
+      ]
+    },
+    {
+      "document_number": "2026-14851",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Lead",
+      "abstract": "OSHA is providing an additional comment period to allow interested people to comment on OSHA's proposal to revise the Lead standards. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14851/lead",
+      "significant": false,
+      "industry_tags": [
+        "robotics_machinery",
+        "power_electrical",
+        "auto_ev_parts"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "산업안전보건청(OSHA) 납(Lead) 기준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "미국 산업안전보건청(OSHA)이 납(Lead) 기준 개정안에 대한 추가 의견 수렴 기간을 30일 연장함.",
+        "의견마감일은 2026년 8월 21일이며, 시행일은 명시된 시행일·마감일 없음(의견마감일 제외).",
+        "미국 내 제조 및 건설 현장을 운영하는 한국 기업은 작업장 내 납 노출 기준 변경이 미치는 영향을 검토하고 의견 제출 여부를 확인 권고."
+      ],
+      "summary_en": [
+        "OSHA is re-opening the rulemaking record to provide an additional 30-day public comment period on its proposal to revise the Lead standards following review by the Advisory Committee on Construction Safety and Health.",
+        "Comments close on August 21, 2026, and no specific effective date is provided in the abstract."
+      ]
+    },
+    {
+      "document_number": "2026-14850",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Inorganic Arsenic",
+      "abstract": "OSHA is providing an additional comment period to allow interested people to comment on OSHA's proposal to revise the Inorganic Arsenic standard. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14850/inorganic-arsenic",
+      "significant": false,
+      "industry_tags": [
+        "robotics_machinery",
+        "power_electrical"
+      ],
+      "relevance": "MEDIUM",
+      "title_ko": "무기 비소(Inorganic Arsenic) 기준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "미국 노동부 직업안전보건청(OSHA)이 무기 비소 기준 개정안에 대해 30일간의 추가 공개 의견 수렴 기간을 엶.",
+        "의견마감일: 2026년 8월 21일 (시행일 명시된 시행일·마감일 없음)",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "OSHA is reopening the rulemaking record to provide an additional 30-day comment period for the proposed revision of the Inorganic Arsenic standard.",
+        "Comments close on August 21, 2026, with no specific effective date currently stated."
+      ]
+    },
+    {
+      "document_number": "2026-14847",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "1,2-Dibromo-3-Chloropropane",
+      "abstract": "OSHA is providing an additional comment period to allow interested persons to comment on OSHA's proposal to revise the 1,2- dibromo-3-chloropropane standard. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14847/12-dibromo-3-chloropropane",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor",
+        "robotics_machinery",
+        "power_electrical",
+        "auto_ev_parts"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "1,2-디브로모-3-클로로프로판(DBCP) 표준 개정안에 대한 추가 의견 수렴 공고",
+      "summary_ko": [
+        "미국 직업안전위생청(OSHA)이 1,2-디브로모-3-클로로프로판(DBCP) 표준 개정안에 대한 추가 의견 수렴 기간을 30일간 재개함",
+        "시행일 명시된 시행일·마감일 없음 / 의견마감일 2026년 8월 21일",
+        "미국 내 제조 시설을 운영하는 한국 기업은 화학물질 안전 기준 변경에 따른 영향 검토를 위해 원문 확인 권고"
+      ],
+      "summary_en": [
+        "OSHA is reopening the rulemaking record to provide an additional 30-day comment period on the proposed revision to the 1,2-dibromo-3-chloropropane standard.",
+        "No effective date is specified, and comments are due by August 21, 2026."
+      ]
+    },
+    {
+      "document_number": "2026-14846",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Inorganic Arsenic",
+      "abstract": "OSHA is providing an additional comment period to allow interested people to comment on OSHA's proposal to revise the Inorganic Arsenic standard. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14846/inorganic-arsenic",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor",
+        "power_electrical",
+        "auto_ev_parts",
+        "robotics_machinery"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "무기 비소(Inorganic Arsenic) 기준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "노동부 직업안전보건청(OSHA)이 무기 비소 표준 개정안에 대한 추가 30일간의 공개 의견 수렴 기간을 엶.",
+        "의견마감일: 2026년 8월 21일 (시행일: 명시된 시행일·마감일 없음)",
+        "제조업 사업장은 무기 비소 관련 근로자 안전 기준 변경이 미칠 영향을 검토하고 필요시 의견을 제출할 것을 권고함"
+      ],
+      "summary_en": [
+        "OSHA is reopening the rulemaking record to provide an additional 30-day comment period for the proposed revision of the Inorganic Arsenic standard.",
+        "Comments close on August 21, 2026, with no specific effective date provided yet."
+      ]
+    },
+    {
+      "document_number": "2026-14845",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Acrylonitrile",
+      "abstract": "OSHA is providing an additional comment period to allow interested persons to comment on OSHA's proposal to revise the Acrylonitrile standard. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14845/acrylonitrile",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor",
+        "robotics_machinery",
+        "power_electrical",
+        "auto_ev_parts"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "아크릴로니트릴 표준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "미국 노동부 직업안전보건청(OSHA)은 아크릴로니트릴 표준 개정안에 대한 추가 대중 의견 수렴 기간을 30일간 재개방함.",
+        "의견마감일은 2026년 8월 21일이며, 명시된 시행일은 없음.",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "OSHA is reopening the rulemaking record for the Acrylonitrile standard to provide an additional 30-day comment period following review by the Advisory Committee on Construction Safety and Health.",
+        "The comments close on August 21, 2026, and no specific effective date has been stated yet."
+      ]
+    },
+    {
+      "document_number": "2026-14132",
+      "target_agency": "BIS",
+      "publication_date": "2026-07-14",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Enhanced Favorable Treatment for the United Arab Emirates Under the Export Administration Regulations",
+      "abstract": "In this final rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) to provide enhanced favorable treatment for the United Arab Emirates (UAE). Specifically, BIS is removing the UAE from Country Groups D:3 and D:4 and adding the UAE to Country Group A:5. More license exceptions will now be available, including Strategic Trade Authorization (STA) for the UAE Government and approved commercial entities in the UAE. STA will authorize the export, reexport, or transfer (in-country) of military items; certain commercial satellites and spacecraft; and dual-use items useful in, inter alia, oil and gas production, desalination, and civil nuclear power generation. The UAE Government and approved commercial entities will also have license-free access to advanced computing items, consistent with the May 2025 U.S.-UAE Artificial Intelligence Cooperation framework, without compromising U.S. digital infrastructure buildout.",
+      "comments_close_on": "",
+      "effective_on": "2026-07-10",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/14/2026-14132/enhanced-favorable-treatment-for-the-united-arab-emirates-under-the-export-administration",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "수출관리규정(EAR)상 아랍에미리트(UAE)에 대한 우대 조치 강화",
+      "summary_ko": [
+        "상무부 산업안보국(BIS)은 UAE를 국가 그룹 D:3 및 D:4에서 제외하고 국가 그룹 A:5에 추가하여 첨단 컴퓨팅 품목 등에 대한 면허 면제 및 라이선스 예외를 확대함.",
+        "시행일: 2026년 7월 10일 (의견마감일: 명시된 시행일·마감일 없음)",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security (BIS) amended the Export Administration Regulations (EAR) to grant enhanced favorable treatment and expanded license exceptions for the UAE.",
+        "The rule took effect on July 10, 2026, providing license-free access to advanced computing items and STA eligibility for approved entities."
+      ]
+    },
+    {
+      "document_number": "2026-13875",
+      "target_agency": "DOE",
+      "publication_date": "2026-07-09",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Zero-Based Regulating",
+      "abstract": "Due to receipt of adverse comments, the Department of Energy (DOE) is withdrawing the direct final rule titled \"Zero-Based Regulating,\" which published on May 29, 2026.",
+      "comments_close_on": "",
+      "effective_on": "2026-07-09",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/09/2026-13875/zero-based-regulating",
+      "significant": true,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "MEDIUM",
+      "title_ko": "에너지부(DOE), '제로 기반 규제' 직접 최종 규칙 철회",
+      "summary_ko": [
+        "에너지부(DOE)가 반대 의견 접수로 인해 2026년 5월 29일 자로 공고된 '제로 기반 규제' 직접 최종 규칙을 철회함",
+        "시행일 2026년 7월 9일 (의견마감일: 명시된 시행일·마감일 없음)",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The Department of Energy (DOE) is withdrawing the direct final rule titled 'Zero-Based Regulating' published on May 29, 2026, due to adverse comments.",
+        "The withdrawal is effective July 9, 2026, with no specific comment deadline provided."
+      ]
+    },
+    {
+      "document_number": "2026-13674",
+      "target_agency": "DOE",
+      "publication_date": "2026-07-07",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Energy Conservation Program: Procedures, Interpretations, and Policies for Consideration of New or Revised Energy Conservation Standards and Test Procedures for Consumer Products and Certain Commercial/Industrial Equipment",
+      "abstract": "The U.S. Department of Energy (\"DOE\" or \"the Department\") proposes to update the Department's current rulemaking methodology titled, \"Procedures, Interpretations, and Policies for Consideration of New or Revised Energy Conservation Standards and Test Procedures for Consumer Products and Certain Commercial/Industrial Equipment\" (\"Process Rule\"). Specifically, DOE proposes to: make Appendix A binding on DOE for certain actions; amend objectives and considerations consistent with recent Executive orders and Department policies; add a definition of \"significant energy savings\"; re-instate the comparative analysis requirement, described as a \"walk up\" approach; include certain economic thresholds; re-instate the description of clear and convincing evidence; and revert to language from the 2020 Process Rule text, with minor edits, in several sections. In addition to requesting written comments on its proposal, DOE will also hold a public meeting to discuss this proposal and obtain additional input.",
+      "comments_close_on": "2026-08-06",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/07/2026-13674/energy-conservation-program-procedures-interpretations-and-policies-for-consideration-of-new-or",
+      "significant": true,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "미국 에너지부(DOE), 상업·산업용 장비 및 소비재 에너지 보존 기준 관련 프로세스 규칙 개정 제안",
+      "summary_ko": [
+        "미국 에너지부(DOE)가 상업·산업용 장비 및 소비재의 에너지 보존 기준과 시험 절차를 수립하기 위한 프로세스 규칙(Process Rule) 개정안을 제안함.",
+        "의견마감일은 2026년 8월 6일이며, 명시된 시행일은 없음.",
+        "대미 수출용 상업 및 산업용 장비 제조기업은 에너지 효율 기준 및 시험 절차 변경에 따른 규제 영향을 파악하기 위해 원문 확인 권고."
+      ],
+      "summary_en": [
+        "The U.S. Department of Energy proposes updates to its Process Rule regarding energy conservation standards and test procedures for consumer products and commercial/industrial equipment.",
+        "Comments close on August 6, 2026, and no specific effective date is provided in the abstract."
+      ]
+    },
+    {
+      "document_number": "2026-13673",
+      "target_agency": "DOE",
+      "publication_date": "2026-07-07",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Energy Conservation Program: Review of DOE's Analytic Methods for Setting Energy Conservation Standards",
+      "abstract": "The U.S. Department of Energy (\"DOE\" or the \"Department\") requests comment regarding the assumptions, models, and methodologies that DOE uses in setting energy conservation standards for covered products and equipment. Relatedly, DOE also requests comments on the report summarizing the work conducted by the National Academies of Sciences, Engineering, and Medicine (\"NASEM\") Committee on Review of Methods for Setting Building and Equipment Performance Standards. DOE also welcomes the submission of data, peer-reviewed studies, and other relevant information related to how DOE might implement NASEM report recommendations and to DOE's analytical methodology for evaluating energy conservation standards in general.",
+      "comments_close_on": "2026-09-08",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/07/2026-13673/energy-conservation-program-review-of-does-analytic-methods-for-setting-energy-conservation",
+      "significant": false,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "미국 에너지부(DOE) 에너지보존 표준 설정 분석 방법론 검토에 대한 의견 수렴",
+      "summary_ko": [
+        "미국 에너지부(DOE)는 대상 제품 및 설비에 대한 에너지보존 표준 설정 시 사용하는 가정, 모델, 방법론에 대한 의견을 요청함.",
+        "의견마감일은 2026년 9월 8일이며, 명시된 시행일은 없음.",
+        "미국 내 전력 및 전기 관련 설비를 제조·수출하는 한국 기업은 분석 방법론 변경이 향후 제품 규격에 미칠 영향을 검토하고 원문 확인을 권고함."
+      ],
+      "summary_en": [
+        "The U.S. Department of Energy requests comments on the assumptions, models, and methodologies used for setting energy conservation standards for covered products and equipment.",
+        "Comments close on September 8, 2026, and no effective date is specified."
+      ]
+    },
+    {
+      "document_number": "2026-12475",
+      "target_agency": "DOE",
+      "publication_date": "2026-06-22",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Application for Authorization To Transmit Electric Energy to a Foreign Country",
+      "abstract": "The Department of Energy (DOE or the Department) is publishing this document to finalize the proposed rule and respond to comments received on the notice of proposed rulemaking (NOPR) entitled, \"Application for Authorization to Transmit Electric Energy to a Foreign Country,\" published on May 16, 2025. This final rule will simplify the application process for authorizations to transmit electric energy to a foreign country, as required by the Federal Power Act (FPA).",
+      "comments_close_on": "",
+      "effective_on": "2026-07-22",
+      "html_url": "https://www.federalregister.gov/documents/2026/06/22/2026-12475/application-for-authorization-to-transmit-electric-energy-to-a-foreign-country",
+      "significant": true,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "외국으로의 전력 송전 허가 신청 절차 간소화 최종 규칙",
+      "summary_ko": [
+        "미국 에너지부(DOE)는 연방전력법(FPA)에 따른 외국 송전 허가 신청 절차를 간소화하는 최종 규칙을 공고함.",
+        "시행일 2026년 7월 22일, 의견마감일 명시된 시행일·마감일 없음",
+        "미국 내 전력 및 에너지 인프라 관련 한국 진출 기업은 간소화된 송전 허가 절차에 따른 규정 변화를 확인하고 원문 검토를 권고함."
+      ],
+      "summary_en": [
+        "The Department of Energy finalized a rule to simplify the application process for authorizations to transmit electric energy to a foreign country under the Federal Power Act.",
+        "The rule becomes effective on July 22, 2026, streamlining regulatory requirements for cross-border power transmission."
+      ]
+    },
+    {
+      "document_number": "2026-12066",
+      "target_agency": "DOE",
+      "publication_date": "2026-06-16",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Assistance to Foreign Atomic Energy Activities",
+      "abstract": "On April 13, 2026, the Secretary of Energy (\"Secretary\") issued a Determination generally authorizing the destination of Thailand for exports of controlled nuclear technology and assistance under DOE's regulation on Assistance to Foreign Atomic Energy Activities. Accordingly, DOE is issuing this final rule to add Thailand to the generally authorized destinations list in appendix A.",
+      "comments_close_on": "",
+      "effective_on": "2026-06-16",
+      "html_url": "https://www.federalregister.gov/documents/2026/06/16/2026-12066/assistance-to-foreign-atomic-energy-activities",
+      "significant": false,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "MEDIUM",
+      "title_ko": "외국 원자력 에너지 활동 지원 규정 개정: 태국을 일반 승인 목적지 목록에 추가",
+      "summary_ko": [
+        "미국 에너지부(DOE)는 통제된 원자력 기술 및 지원의 수출 목적지로 태국을 일반 승인 목록(부록 A)에 추가하는 최종 규칙을 공고함.",
+        "시행일 2026-06-16, 명시된 시행일·마감일 없음 (의견마감일 없음)",
+        "원자력 관련 기술 및 전력 부품 수출입을 다루는 한국 제조·진출 기업은 해당 국가별 수출 승인 요건 변경 사항에 대해 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The Department of Energy is issuing a final rule to add Thailand to the generally authorized destinations list for exports of controlled nuclear technology and assistance.",
+        "The rule is effective June 16, 2026, with no public comment period specified in the metadata."
       ]
     }
   ]
