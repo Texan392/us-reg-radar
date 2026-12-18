@@ -207,7 +207,7 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
 
   <!-- 상단 헤더 -->
   <header class="bg-slate-950 text-white border-b border-slate-800 sticky top-0 z-30">
-    <div class="max-w-6xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
+    <div class="max-w-7xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
         <div class="w-9 h-9 rounded-xl bg-emerald-500 text-slate-950 font-black flex items-center justify-center text-sm shadow">
           US
@@ -249,18 +249,18 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
 
   <!-- ==================== 대시보드 섹션 ==================== -->
   <section id="dashboard-section" class="bg-slate-100/80 border-b border-slate-200">
-    <div class="max-w-6xl mx-auto px-4 py-5 space-y-4">
+    <div class="max-w-7xl mx-auto px-4 py-4 space-y-3">
 
-      <!-- 1행: 핵심 KPI 카드 4개 -->
-      <div id="kpi-grid" class="grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
+      <!-- 1행: 핵심 KPI 카드 4개 (한 줄 배치) -->
+      <div id="kpi-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
 
-      <!-- 2행: 기관별 현황 / 산업별 분포 / 주요 일정 타임라인 -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+      <!-- 2행: 기관별 현황 / 산업별 분포 / 주요 일정 타임라인 (한 줄 3열 배치) -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
 
         <!-- 기관별 · 문서유형 분포 -->
-        <div class="lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between">
+        <div class="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="flex items-center justify-between gap-2 mb-2.5">
               <h2 id="chart-agency-title" class="text-xs font-bold text-slate-800 uppercase tracking-wide">
                 기관별 규제 현황
               </h2>
@@ -269,17 +269,17 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
                 <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-400"></span>Proposed</span>
               </div>
             </div>
-            <div id="agency-chart" class="space-y-2.5"></div>
+            <div id="agency-chart" class="space-y-1.5"></div>
           </div>
-          <p id="chart-agency-hint" class="text-[11px] text-slate-400 mt-3 pt-2 border-t border-slate-100">
+          <p id="chart-agency-hint" class="text-[11px] text-slate-400 mt-2.5 pt-2 border-t border-slate-100">
             기관 행을 클릭하면 해당 기관 문서만 필터링됩니다.
           </p>
         </div>
 
         <!-- 산업군별 영향 분포 -->
-        <div class="lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between">
+        <div class="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="flex items-center justify-between gap-2 mb-2.5">
               <h2 id="chart-industry-title" class="text-xs font-bold text-slate-800 uppercase tracking-wide">
                 산업군별 영향 분포
               </h2>
@@ -287,25 +287,25 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
                 중복 태깅 포함
               </span>
             </div>
-            <div id="industry-chart" class="space-y-2.5"></div>
+            <div id="industry-chart" class="space-y-1.5"></div>
           </div>
-          <p id="chart-industry-hint" class="text-[11px] text-slate-400 mt-3 pt-2 border-t border-slate-100">
+          <p id="chart-industry-hint" class="text-[11px] text-slate-400 mt-2.5 pt-2 border-t border-slate-100">
             산업군을 클릭하면 아래 브리핑 카드가 즉시 필터링됩니다.
           </p>
         </div>
 
         <!-- 주요 시행일 · 의견마감 타임라인 -->
-        <div class="lg:col-span-4 bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-col justify-between">
+        <div class="bg-white rounded-2xl border border-slate-200 p-3.5 shadow-sm flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between gap-2 mb-3">
+            <div class="flex items-center justify-between gap-2 mb-2.5">
               <h2 id="timeline-title" class="text-xs font-bold text-slate-800 uppercase tracking-wide">
                 주요 시행 · 의견마감 일정
               </h2>
               <span id="timeline-count-badge" class="text-[10px] px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 font-semibold"></span>
             </div>
-            <div id="deadline-timeline" class="space-y-2"></div>
+            <div id="deadline-timeline" class="space-y-1.5"></div>
           </div>
-          <p id="timeline-hint" class="text-[11px] text-slate-400 mt-3 pt-2 border-t border-slate-100">
+          <p id="timeline-hint" class="text-[11px] text-slate-400 mt-2.5 pt-2 border-t border-slate-100">
             일정을 클릭하면 해당 규제 요약 카드로 바로 이동합니다.
           </p>
         </div>
@@ -316,7 +316,7 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
 
   <!-- 필터 컨트롤 바 -->
   <section class="bg-white border-b border-slate-200 shadow-sm">
-    <div class="max-w-6xl mx-auto px-4 py-3.5 space-y-3">
+    <div class="max-w-7xl mx-auto px-4 py-3.5 space-y-3">
       <div class="flex flex-wrap items-center justify-between gap-3">
         <!-- 산업 필터 -->
         <div id="industry-filters" class="flex flex-wrap items-center gap-1.5"></div>
@@ -354,13 +354,13 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
   </section>
 
   <!-- 메인 카드 리스트 -->
-  <main class="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 py-6">
     <div id="cards-container" class="grid grid-cols-1 gap-4"></div>
   </main>
 
   <!-- 최하단 고정 면책 문구 -->
   <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 mt-10">
-    <div class="max-w-6xl mx-auto px-4 py-4 text-xs leading-relaxed flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+    <div class="max-w-7xl mx-auto px-4 py-4 text-xs leading-relaxed flex flex-col sm:flex-row sm:items-center justify-between gap-2">
       <p id="footer-disclaimer"></p>
       <span class="text-[11px] text-slate-500 shrink-0">Source: federalregister.gov API</span>
     </div>
@@ -650,55 +650,55 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
       // 1. KPI 카드 4개 렌더링
       document.getElementById("kpi-grid").innerHTML = `
         <button onclick="resetAllFilters()"
-          class="text-left bg-white rounded-2xl border border-slate-200 p-4 shadow-sm hover:border-slate-400 transition">
-          <div class="flex items-center justify-between">
-            <span class="text-[11px] font-semibold text-slate-500">${escapeHtml(t.kpiTotalLabel)}</span>
-            <span class="text-sm">📑</span>
+          class="text-left bg-white rounded-2xl border border-slate-200 p-3 shadow-sm hover:border-slate-400 transition">
+          <div class="flex items-center justify-between gap-1">
+            <span class="text-[11px] font-semibold text-slate-500 truncate">${escapeHtml(t.kpiTotalLabel)}</span>
+            <span class="text-sm shrink-0">📑</span>
           </div>
-          <div class="mt-2 flex items-baseline gap-1">
-            <span class="text-2xl sm:text-3xl font-black text-slate-900">${total}</span>
+          <div class="mt-1.5 flex items-baseline gap-1">
+            <span class="text-xl sm:text-2xl font-black text-slate-900">${total}</span>
             <span class="text-xs font-semibold text-slate-400">${escapeHtml(t.unitCount)}</span>
           </div>
-          <div class="mt-1.5 text-[11px] text-slate-500">${escapeHtml(t.kpiTotalSub(ruleCount, proposedCount))}</div>
+          <div class="mt-1 text-[11px] text-slate-500 truncate">${escapeHtml(t.kpiTotalSub(ruleCount, proposedCount))}</div>
         </button>
 
         <button onclick="toggleKpiHighMed()"
-          class="text-left bg-white rounded-2xl border p-4 shadow-sm transition ${relChecked ? 'border-emerald-500 ring-2 ring-emerald-500/20 bg-emerald-50/30' : 'border-slate-200 hover:border-emerald-400'}">
-          <div class="flex items-center justify-between">
-            <span class="text-[11px] font-semibold text-slate-500">${escapeHtml(t.kpiHighMedLabel)}</span>
-            <span class="text-sm">🎯</span>
+          class="text-left bg-white rounded-2xl border p-3 shadow-sm transition ${relChecked ? 'border-emerald-500 ring-2 ring-emerald-500/20 bg-emerald-50/30' : 'border-slate-200 hover:border-emerald-400'}">
+          <div class="flex items-center justify-between gap-1">
+            <span class="text-[11px] font-semibold text-slate-500 truncate">${escapeHtml(t.kpiHighMedLabel)}</span>
+            <span class="text-sm shrink-0">🎯</span>
           </div>
-          <div class="mt-2 flex items-baseline gap-1.5">
-            <span class="text-2xl sm:text-3xl font-black text-emerald-600">${highMedCount}</span>
+          <div class="mt-1.5 flex items-baseline gap-1.5">
+            <span class="text-xl sm:text-2xl font-black text-emerald-600">${highMedCount}</span>
             <span class="text-xs font-semibold text-slate-400">${total ? Math.round((highMedCount / total) * 100) : 0}%</span>
           </div>
-          <div class="mt-1.5 text-[11px] text-slate-500">${escapeHtml(t.kpiHighMedSub(highCount, medCount))}</div>
+          <div class="mt-1 text-[11px] text-slate-500 truncate">${escapeHtml(t.kpiHighMedSub(highCount, medCount))}</div>
         </button>
 
         <button onclick="toggleKpiDeadlines()"
-          class="text-left bg-white rounded-2xl border p-4 shadow-sm transition ${dlChecked ? 'border-rose-500 ring-2 ring-rose-500/20 bg-rose-50/30' : 'border-slate-200 hover:border-rose-400'}">
-          <div class="flex items-center justify-between">
-            <span class="text-[11px] font-semibold text-slate-500">${escapeHtml(t.kpiDeadlinesLabel)}</span>
-            <span class="text-sm">⏰</span>
+          class="text-left bg-white rounded-2xl border p-3 shadow-sm transition ${dlChecked ? 'border-rose-500 ring-2 ring-rose-500/20 bg-rose-50/30' : 'border-slate-200 hover:border-rose-400'}">
+          <div class="flex items-center justify-between gap-1">
+            <span class="text-[11px] font-semibold text-slate-500 truncate">${escapeHtml(t.kpiDeadlinesLabel)}</span>
+            <span class="text-sm shrink-0">⏰</span>
           </div>
-          <div class="mt-2 flex items-baseline gap-1">
-            <span class="text-2xl sm:text-3xl font-black text-rose-600">${datedDocs.length}</span>
+          <div class="mt-1.5 flex items-baseline gap-1">
+            <span class="text-xl sm:text-2xl font-black text-rose-600">${datedDocs.length}</span>
             <span class="text-xs font-semibold text-slate-400">${escapeHtml(t.unitCount)}</span>
           </div>
-          <div class="mt-1.5 text-[11px] text-slate-500">${escapeHtml(t.kpiDeadlinesSub(upcomingCount))}</div>
+          <div class="mt-1 text-[11px] text-slate-500 truncate">${escapeHtml(t.kpiDeadlinesSub(upcomingCount))}</div>
         </button>
 
-        <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
-          <div class="flex items-center justify-between">
-            <span class="text-[11px] font-semibold text-slate-500">${escapeHtml(t.kpiAgenciesLabel)}</span>
-            <span class="text-sm">🏛️</span>
+        <div class="bg-white rounded-2xl border border-slate-200 p-3 shadow-sm">
+          <div class="flex items-center justify-between gap-1">
+            <span class="text-[11px] font-semibold text-slate-500 truncate">${escapeHtml(t.kpiAgenciesLabel)}</span>
+            <span class="text-sm shrink-0">🏛️</span>
           </div>
-          <div class="mt-2 flex items-center gap-1 flex-wrap">
+          <div class="mt-1.5 flex items-center gap-1 flex-wrap">
             ${(activeAgencies.length ? activeAgencies : ["OSHA", "BIS", "EPA", "DOE"]).map(code =>
               `<span class="text-[10px] font-bold px-1.5 py-0.5 rounded border ${agencyColorClass(code)}">${code}</span>`
             ).join("")}
           </div>
-          <div class="mt-2 text-[11px] text-slate-500">${escapeHtml(t.kpiAgenciesSub)}</div>
+          <div class="mt-1.5 text-[11px] text-slate-500 truncate">${escapeHtml(t.kpiAgenciesSub)}</div>
         </div>
       `;
 
@@ -718,7 +718,7 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
 
         return `
           <button onclick="setAgency('${code}')"
-            class="w-full text-left p-2 rounded-xl transition ${isActive ? 'bg-emerald-50 ring-1 ring-emerald-400' : 'hover:bg-slate-50'}">
+            class="w-full text-left p-1.5 rounded-xl transition ${isActive ? 'bg-emerald-50 ring-1 ring-emerald-400' : 'hover:bg-slate-50'}">
             <div class="flex items-center justify-between text-xs mb-1">
               <span class="font-bold text-slate-800 flex items-center gap-1.5">
                 <span class="text-[10px] px-1.5 py-0.5 rounded border ${agencyColorClass(code)}">${code}</span>
@@ -728,7 +728,7 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
                 <span class="text-[10px] text-slate-400 font-normal">(${rCount}R / ${pCount}P)</span>
               </span>
             </div>
-            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden flex">
+            <div class="w-full h-1.5 bg-slate-100 rounded-full overflow-hidden flex">
               <div class="bg-blue-500 h-full transition-all" style="width:${rPct}%"></div>
               <div class="bg-amber-400 h-full transition-all" style="width:${pPct}%"></div>
             </div>
@@ -818,12 +818,12 @@ def build_html(docs: list[dict], source_disclaimer: str) -> str:
       if (events.length === 0) {
         timelineEl.innerHTML = `<div class="text-xs text-slate-400 py-6 text-center">${escapeHtml(t.timelineEmpty)}</div>`;
       } else {
-        timelineEl.innerHTML = events.slice(0, 5).map(ev => {
+        timelineEl.innerHTML = events.slice(0, 4).map(ev => {
           const dBadge = formatDDayBadge(ev.diff);
           const kindColor = ev.kind === "comment" ? "text-rose-700" : "text-blue-700";
           return `
             <button onclick="jumpToDoc(${ev.docId})"
-              class="w-full text-left p-2 rounded-xl border border-slate-100 hover:border-emerald-300 hover:bg-emerald-50/40 transition flex items-start justify-between gap-2">
+              class="w-full text-left p-1.5 rounded-xl border border-slate-100 hover:border-emerald-300 hover:bg-emerald-50/40 transition flex items-start justify-between gap-2">
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5 text-[10px] mb-0.5">
                   <span class="font-bold px-1.5 py-0.5 rounded border ${agencyColorClass(ev.agency)}">${escapeHtml(ev.agency)}</span>
