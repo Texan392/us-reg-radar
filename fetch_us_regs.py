@@ -1,3 +1,22 @@
+#!/usr/bin/env python3
+"""
+미국 Federal Register 공식 API에서 4개 핵심 기관(OSHA, BIS, EPA, DOE)의
+2026년 이후 신설·개정 규제(RULE / PRORULE)를 수집해 raw_us_regs.json에 저장합니다.
+"""
+
+import json
+import ssl
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent
+OUTPUT_FILE = BASE_DIR / "raw_us_regs.json"
+API_URL = "https://www.federalregister.gov/api/v1/documents.json"
+
 # 4개 핵심 기관과 2026년 이후 기관당 최대 수집 건수 (최대 48건)
 TARGET_AGENCIES = [
     ("OSHA", "occupational-safety-and-health-administration"),
@@ -80,41 +99,6 @@ HIGH_PRIORITY_PATTERNS = [
     "automotive",
     "import",
     "supply chain",
-]
-ITEMS_PER_AGENCY = 3
-CANDIDATES_PER_AGENCY = 15
-
-# API에서 가져올 필수 필드
-FIELDS = [
-    "document_number",
-    "publication_date",
-    "type",
-    "agencies",
-    "title",
-    "abstract",
-    "comments_close_on",
-    "effective_on",
-    "html_url",
-]
-
-# 제조·장비·반도체·전력 실무와 거리가 먼 일상적 행정 규칙을 후순위로 미루기 위한 키워드
-LOW_PRIORITY_PATTERNS = [
-    "air plan approval",
-    "state implementation plan",
-    "approval and promulgation of air quality",
-    "pesticide tolerance",
-    "pesticide tolerances",
-    "exemption from the requirement of a tolerance",
-    "information collection",
-    "paperwork",
-    "technical correction",
-    "correcting amendment",
-    "nomenclature change",
-    "hydroelectric",
-    "hydropower",
-    "fishery",
-    "endangered species",
-    "delegation of authority",
 ]
 
 
