@@ -1,0 +1,68 @@
+name: Daily US Reg Radar Update
+
+on:
+  schedule:
+    # 매일 한국시간(KST) 오전 8시 00분 (= UTC 23:00) 자동 실행
+    - cron: '0 23 * * *'
+  # 원할 때 버튼 한 번으로 즉시 실행할 수 있는 수동 스위치
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  TZ: Asia/Seoul
+
+jobs:
+  update-briefing:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. 저장소 코드 불러오기
+        uses: actions/checkout@v4
+
+      - name: 2. Python 3.12 환경 준비
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 3. 미국 규제 수집 → AI 요약 → HTML 생성
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set -e
+          trap 'rm -f .env' EXIT
+          printf 'GEMINI_API_KEY=%s\n' "$GEMINI_API_KEY" > .env
+
+          echo "=== Step 1: Federal Register 최신 규제 수집 ==="
+          python3 fetch_us_regs.py
+
+          echo "=== Step 2: Gemini AI 요약 (혼잡 시 최대 3회 자동 재시도) ==="
+          for attempt in 1 2 3; do
+            if python3 summarize_us_regs.py; then
+              break
+            fi
+            if [ "$attempt" -eq 3 ]; then
+              echo "3회 시도 모두 실패했습니다."
+              exit 1
+            fi
+            echo "일시적 서버 혼잡(503 등) - 15초 후 재시도합니다 ($attempt/3)..."
+            sleep 15
+          done
+
+          echo "=== Step 3: 브리핑 웹페이지 생성 ==="
+          python3 build_briefing.py
+          cp briefing.html index.html
+          rm -f .env
+
+      - name: 4. 업데이트된 웹페이지 자동 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add raw_us_regs.json summarized_us_regs.json briefing.html index.html
+          if git diff --staged --quiet; then
+            echo "변경된 내용이 없어 커밋을 건너뜁니다."
+          else
+            git commit -m "chore: update daily US regulatory briefing"
+            git push
+          fi
