@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T11:52:45",
+  "updated_at": "2026-12-18T11:57:48",
   "archive_since": "2026-01-01",
   "disclaimer": "※ 공개된 미국 연방관보(Federal Register) 기반 모니터링 요약이며 법률·인증 자문이 아닙니다. 중요한 의사결정 전 반드시 공식 원문을 확인하세요.",
-  "count": 57,
+  "count": 60,
   "documents": [
     {
       "publication_date": "2026-12-17",
@@ -467,6 +467,33 @@
       "summary_en": [
         "The EPA is proposing to revise regulations to exclude certain discarded leather personal protective equipment from being classified as hazardous waste.",
         "No effective date is specified, and comments are due by January 26, 2027."
+      ]
+    },
+    {
+      "document_number": "2026-24084",
+      "target_agency": "EPA",
+      "publication_date": "2026-11-27",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Technical Updates to the RCRA Hazardous Waste Permitting Regulations-Permitting Technical Updates Rule",
+      "abstract": "The Environmental Protection Agency (EPA) is proposing technical updates to the regulations implementing the Resource Conservation and Recovery Act (RCRA) governing hazardous waste treatment, storage, and disposal facilities (TSDFs), as well as associated permitting requirements. The proposal also includes a few conforming technical updates to the generator and transporter regulations. The RCRA hazardous waste TSDF permitting regulations have remained largely unchanged for over three decades, despite evolving standards and practices. Collectively, these revisions are intended to address inadvertent errors, remove obsolete references, reflect current information and standards, and implement targeted updates to the RCRA permitting regulations to improve clarity, consistency, and efficiency in the hazardous waste TSDF permitting program. Through a separate Federal Register document, EPA will be seeking input on areas in the RCRA permitting program and permitting regulations to consider for permitting policy or regulatory reform. This proposed rule helps clear the way for potential future regulatory actions that could improve implementation of the RCRA hazardous waste permitting program. It serves as a maintenance action and does not preclude the possibility of future permitting reform.",
+      "comments_close_on": "2026-12-28",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24084/technical-updates-to-the-rcra-hazardous-waste-permitting-regulations-permitting-technical-updates",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "MEDIUM",
+      "title_ko": "RCRA 유해폐기물 허가 규정 기술적 업데이트 제안",
+      "summary_ko": [
+        "미국 환경청(EPA)은 자원보존및복원법(RCRA)에 따른 유해폐기물 처리·저장·처분시설(TSDF) 허가 규정 및 관련 규정에 대한 기술적 업데이트를 제안함",
+        "시행일 명시된 시행일·마감일 없음 / 의견마감일 2026년 12월 28일",
+        "한국 제조·진출 기업 실무 체크포인트 직접 영향이 불명확하면 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The EPA is proposing technical updates to RCRA hazardous waste permitting regulations for treatment, storage, and disposal facilities to improve clarity and consistency.",
+        "No effective date is specified, and public comments close on December 28, 2026."
       ]
     },
     {
@@ -1463,6 +1490,65 @@
       "summary_en": [
         "OSHA is reopening the rulemaking record for the Acrylonitrile standard to provide an additional 30-day comment period following review by the Advisory Committee on Construction Safety and Health.",
         "The comments close on August 21, 2026, and no specific effective date has been stated yet."
+      ]
+    },
+    {
+      "document_number": "2026-14849",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "Formaldehyde",
+      "abstract": "OSHA is providing an additional comment period to allow interested people to comment on OSHA's proposal to revise the Formaldehyde standard. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14849/formaldehyde",
+      "significant": false,
+      "industry_tags": [
+        "robotics_machinery",
+        "auto_ev_parts"
+      ],
+      "relevance": "MEDIUM",
+      "title_ko": "포름알데히드 기준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "미국 직업안전보건청(OSHA)이 포름알데히드 표준 개정안에 대한 추가 의견 수렴 기간을 제공함.",
+        "의견마감일은 2026년 8월 21일이며, 명시된 시행일은 없음.",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "OSHA is reopening the rulemaking record to provide an additional 30-day comment period for the proposed revision of the Formaldehyde standard.",
+        "Comments close on August 21, 2026, with no effective date specified yet."
+      ]
+    },
+    {
+      "document_number": "2026-14844",
+      "target_agency": "OSHA",
+      "publication_date": "2026-07-22",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Labor Department",
+        "Occupational Safety and Health Administration"
+      ],
+      "title": "13 Carcinogens (4-Nitrobiphenyl, etc.)",
+      "abstract": "OSHA is providing an additional comment period to allow interested persons to comment on OSHA's proposal to revise the 13 Carcinogens (4-Nitrobiphenyl, etc.) standard. Following consideration of the rulemaking by OSHA's Advisory Committee on Construction Safety and Health (ACCSH), OSHA is re-opening the record for this rulemaking to provide an additional 30 days for public comment.",
+      "comments_close_on": "2026-08-21",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/07/22/2026-14844/13-carcinogens-4-nitrobiphenyl-etc",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "MEDIUM",
+      "title_ko": "13종 발암물질 표준 개정안에 대한 추가 의견 수렴 기간 설정",
+      "summary_ko": [
+        "OSHA는 13종 발암물질 표준 개정 제안에 대해 추가로 30일간의 의견 수렴 기간을 제공함",
+        "시행일 명시된 시행일·마감일 없음 / 의견마감일: 2026년 8월 21일",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "OSHA is reopening the rulemaking record to provide an additional 30-day comment period on the proposed revision to the 13 Carcinogens standard.",
+        "No effective date is specified, and public comments are due by August 21, 2026."
       ]
     },
     {
