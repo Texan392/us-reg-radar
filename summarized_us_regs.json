@@ -1,9 +1,36 @@
 {
-  "updated_at": "2026-12-18T11:57:48",
+  "updated_at": "2026-12-19T10:48:55",
   "archive_since": "2026-01-01",
   "disclaimer": "※ 공개된 미국 연방관보(Federal Register) 기반 모니터링 요약이며 법률·인증 자문이 아닙니다. 중요한 의사결정 전 반드시 공식 원문을 확인하세요.",
-  "count": 60,
+  "count": 61,
   "documents": [
+    {
+      "document_number": "2026-25823",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-18",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Hazardous Waste Management System; Identification and Listing of Hazardous Waste",
+      "abstract": "The Environmental Protection Agency (EPA) is granting a petition submitted by WRB Refining in Borger, Texas to exclude (or \"delist\") up to 700 cubic yards of F037 (petroleum refinery sludge) solids to be removed from their stormwater storage tanks annually for a continuous delisting. This determination is based on information the petitioner provided to the Agency, completion of sampling, and risk assessment using the Delisting Risk Assessment Software (DRAS). After careful analysis of the petition and evaluation of comments submitted by the public, the EPA has concluded that the petitioned waste is not a hazardous waste when disposed of in Subtitle D landfill. This exclusion applies to the stormwater solids generated at the WRB Refining Borger, Texas facility. Accordingly, this final rule excludes the petitioned waste from the requirements of hazardous waste regulations under the Resource Conservation and Recovery Act (RCRA) when disposed of in a Subtitle D landfill and imposes testing conditions to ensure that the future-generated waste remains qualified for delisting.",
+      "comments_close_on": "",
+      "effective_on": "2026-12-18",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25823/hazardous-waste-management-system-identification-and-listing-of-hazardous-waste",
+      "significant": false,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "미국 EPA, 특정 정유 슬러지 폐기물에 대한 유해폐기물 제외(delisting) 최종 규칙 승인",
+      "summary_ko": [
+        "미국 환경청(EPA)은 텍사스주 소재 WRB Refining의 정유 시설에서 발생하는 특정 stormwater 저장 탱크 고형 폐기물(최대 연간 700세제곱야드)을 유해폐기물 규제 대상에서 제외하는 청원을 승인함.",
+        "시행일 2026-12-18, 의견마감일 명시된 시행일·마감일 없음",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The EPA has finalized a rule granting a petition to exclude up to 700 cubic yards of specific petroleum refinery sludge solids annually from hazardous waste regulations when disposed of in a Subtitle D landfill.",
+        "The rule is effective on December 18, 2026, and applies specifically to the WRB Refining facility in Borger, Texas."
+      ]
+    },
     {
       "publication_date": "2026-12-17",
       "type": "Rule",

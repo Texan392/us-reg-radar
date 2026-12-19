@@ -1,9 +1,24 @@
 {
-  "fetched_at": "2026-12-18T11:57:33",
+  "fetched_at": "2026-12-19T10:48:52",
   "since_date": "2026-01-01",
   "filter": "RULE & PRORULE since 2026-01-01 across OSHA, BIS, EPA, DOE",
   "count": 48,
   "results": [
+    {
+      "document_number": "2026-25823",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-18",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Hazardous Waste Management System; Identification and Listing of Hazardous Waste",
+      "abstract": "The Environmental Protection Agency (EPA) is granting a petition submitted by WRB Refining in Borger, Texas to exclude (or \"delist\") up to 700 cubic yards of F037 (petroleum refinery sludge) solids to be removed from their stormwater storage tanks annually for a continuous delisting. This determination is based on information the petitioner provided to the Agency, completion of sampling, and risk assessment using the Delisting Risk Assessment Software (DRAS). After careful analysis of the petition and evaluation of comments submitted by the public, the EPA has concluded that the petitioned waste is not a hazardous waste when disposed of in Subtitle D landfill. This exclusion applies to the stormwater solids generated at the WRB Refining Borger, Texas facility. Accordingly, this final rule excludes the petitioned waste from the requirements of hazardous waste regulations under the Resource Conservation and Recovery Act (RCRA) when disposed of in a Subtitle D landfill and imposes testing conditions to ensure that the future-generated waste remains qualified for delisting.",
+      "comments_close_on": null,
+      "effective_on": "2026-12-18",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/18/2026-25823/hazardous-waste-management-system-identification-and-listing-of-hazardous-waste",
+      "significant": false
+    },
     {
       "document_number": "2026-25447",
       "target_agency": "BIS",
@@ -246,21 +261,6 @@
       "comments_close_on": null,
       "effective_on": "2026-11-09",
       "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22788/national-emission-standards-for-hazardous-air-pollutants-polyvinyl-chloride-and-copolymer-production",
-      "significant": false
-    },
-    {
-      "document_number": "2026-22585",
-      "target_agency": "EPA",
-      "publication_date": "2026-11-05",
-      "type": "Proposed Rule",
-      "agencies": [
-        "Environmental Protection Agency"
-      ],
-      "title": "Approval and Promulgation of State Plans for Designated Facilities and Pollutants; Arizona; Control of Emissions From Existing Municipal Solid Waste Landfills",
-      "abstract": "The Environmental Protection Agency (EPA) is proposing to approve a State plan submitted by the Maricopa County Air Quality Department (MCAQD). This plan pertains to the regulation of landfill gas and its components from existing municipal solid waste (MSW) landfills. Maricopa's county plan was submitted in response to the EPA's promulgation of Emissions Guidelines and Compliance Times for MSW landfills. This action is being taken under the Clean Air Act (CAA).",
-      "comments_close_on": "2026-12-07",
-      "effective_on": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/11/05/2026-22585/approval-and-promulgation-of-state-plans-for-designated-facilities-and-pollutants-arizona-control-of",
       "significant": false
     },
     {
