@@ -1,9 +1,40 @@
 {
-  "fetched_at": "2026-12-19T10:48:52",
+  "fetched_at": "2026-12-20T10:34:40",
   "since_date": "2026-01-01",
   "filter": "RULE & PRORULE since 2026-01-01 across OSHA, BIS, EPA, DOE",
   "count": 48,
   "results": [
+    {
+      "document_number": "2026-25903",
+      "target_agency": "BIS",
+      "publication_date": "2026-12-21",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+      "abstract": "This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, 2026, directed the Departments of Commerce and State to modernize export rules so that U.S. space transportation capabilities can compete globally and collaborate more effectively with allies. Executive Order (E.O.) 14369 of December 18, 2025, \"Ensuring America's Space Superiority,\" called for bolstering the national security space architecture and expanding opportunities for U.S. industry to contribute to exploration, lunar and Mars programs, and emerging space markets. E.O. 14335 of August 13, 2025, \"Enabling Competition in the Commercial Space Industry,\" mandated that agencies reduce regulatory friction by removing unnecessary licensing burdens, streamlining authorization processes, and enabling a more competitive commercial launch environment. This IFR accomplishes these reforms by establishing appropriate controls under the Export Administration Regulations (EAR) for items removed by the Department of State from the U.S. Munitions List (USML), which will open export pathways for less-sensitive space items while maintaining strong protections for critical technologies (these portions of the IFR complement a Department of State IFR published elsewhere in this issue (International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV (1400-AE73) (State IFR)). It also creates a new license exception and expands the scope of an existing license exception in the EAR. The new License Exception Commercial Space Activities (CSA) will authorize exports, reexports, and transfers (in- country) of certain items intended for eligible programs or use in space tourism and research, and the expanded License Exception Aircraft, vessels and spacecraft (AVS) will authorize retrieval of spacecraft after splash down. The new License Exception CSA will include most of the Artemis Programs, as well as several other NASA programs, but will not include the Human Landing System (HLS) at this time. The list of programs authorized under License Exception CSA is not static and agencies will update this list consistent with Administration space policy priorities while safeguarding national security.",
+      "comments_close_on": "2027-02-19",
+      "effective_on": "2027-06-01",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "significant": true
+    },
+    {
+      "document_number": "2026-25906",
+      "target_agency": "DOE",
+      "publication_date": "2026-12-21",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "abstract": "The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members of the public in a controlled area where a DOE activity is conducted while aligning the program with current scientific understanding and DOE's mission to foster nuclear innovation and technologies. The proposal would eliminate reference to the \"as low as reasonably achievable\" (\"ALARA\") principle and make minor updates to these regulations to improve clarity, delete obsolete references, and make other conforming changes. DOE also is considering the merits of an increase in the public dose limit to better align with current scientific understanding, while continuing to provide reasonable assurance of adequate protection of public health and safety.",
+      "comments_close_on": "2027-01-20",
+      "effective_on": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "significant": false
+    },
     {
       "document_number": "2026-25823",
       "target_agency": "EPA",
@@ -662,22 +693,6 @@
       "significant": false
     },
     {
-      "document_number": "2026-14132",
-      "target_agency": "BIS",
-      "publication_date": "2026-07-14",
-      "type": "Rule",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "title": "Enhanced Favorable Treatment for the United Arab Emirates Under the Export Administration Regulations",
-      "abstract": "In this final rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) to provide enhanced favorable treatment for the United Arab Emirates (UAE). Specifically, BIS is removing the UAE from Country Groups D:3 and D:4 and adding the UAE to Country Group A:5. More license exceptions will now be available, including Strategic Trade Authorization (STA) for the UAE Government and approved commercial entities in the UAE. STA will authorize the export, reexport, or transfer (in-country) of military items; certain commercial satellites and spacecraft; and dual-use items useful in, inter alia, oil and gas production, desalination, and civil nuclear power generation. The UAE Government and approved commercial entities will also have license-free access to advanced computing items, consistent with the May 2025 U.S.-UAE Artificial Intelligence Cooperation framework, without compromising U.S. digital infrastructure buildout.",
-      "comments_close_on": null,
-      "effective_on": "2026-07-10",
-      "html_url": "https://www.federalregister.gov/documents/2026/07/14/2026-14132/enhanced-favorable-treatment-for-the-united-arab-emirates-under-the-export-administration",
-      "significant": false
-    },
-    {
       "document_number": "2026-13875",
       "target_agency": "DOE",
       "publication_date": "2026-07-09",
@@ -736,21 +751,6 @@
       "effective_on": "2026-07-22",
       "html_url": "https://www.federalregister.gov/documents/2026/06/22/2026-12475/application-for-authorization-to-transmit-electric-energy-to-a-foreign-country",
       "significant": true
-    },
-    {
-      "document_number": "2026-12066",
-      "target_agency": "DOE",
-      "publication_date": "2026-06-16",
-      "type": "Rule",
-      "agencies": [
-        "Energy Department"
-      ],
-      "title": "Assistance to Foreign Atomic Energy Activities",
-      "abstract": "On April 13, 2026, the Secretary of Energy (\"Secretary\") issued a Determination generally authorizing the destination of Thailand for exports of controlled nuclear technology and assistance under DOE's regulation on Assistance to Foreign Atomic Energy Activities. Accordingly, DOE is issuing this final rule to add Thailand to the generally authorized destinations list in appendix A.",
-      "comments_close_on": null,
-      "effective_on": "2026-06-16",
-      "html_url": "https://www.federalregister.gov/documents/2026/06/16/2026-12066/assistance-to-foreign-atomic-energy-activities",
-      "significant": false
     }
   ]
 }

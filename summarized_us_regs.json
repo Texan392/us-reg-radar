@@ -1,9 +1,69 @@
 {
-  "updated_at": "2026-12-19T10:48:55",
+  "updated_at": "2026-12-20T10:34:46",
   "archive_since": "2026-01-01",
   "disclaimer": "※ 공개된 미국 연방관보(Federal Register) 기반 모니터링 요약이며 법률·인증 자문이 아닙니다. 중요한 의사결정 전 반드시 공식 원문을 확인하세요.",
-  "count": 61,
+  "count": 63,
   "documents": [
+    {
+      "document_number": "2026-25903",
+      "target_agency": "BIS",
+      "publication_date": "2026-12-21",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Export Administration Regulations: Combined Space Reform (CSR)",
+      "abstract": "This interim final rule (IFR) is a deregulatory action to advance the President's directives to strengthen U.S. leadership in space commerce, spur commercial innovation, and streamline federal regulations of the space sector. For example, The National Space Transportation Policy of August 20, 2026, directed the Departments of Commerce and State to modernize export rules so that U.S. space transportation capabilities can compete globally and collaborate more effectively with allies. Executive Order (E.O.) 14369 of December 18, 2025, \"Ensuring America's Space Superiority,\" called for bolstering the national security space architecture and expanding opportunities for U.S. industry to contribute to exploration, lunar and Mars programs, and emerging space markets. E.O. 14335 of August 13, 2025, \"Enabling Competition in the Commercial Space Industry,\" mandated that agencies reduce regulatory friction by removing unnecessary licensing burdens, streamlining authorization processes, and enabling a more competitive commercial launch environment. This IFR accomplishes these reforms by establishing appropriate controls under the Export Administration Regulations (EAR) for items removed by the Department of State from the U.S. Munitions List (USML), which will open export pathways for less-sensitive space items while maintaining strong protections for critical technologies (these portions of the IFR complement a Department of State IFR published elsewhere in this issue (International Traffic in Arms Regulations: U.S. Munitions List Categories IV and XV (1400-AE73) (State IFR)). It also creates a new license exception and expands the scope of an existing license exception in the EAR. The new License Exception Commercial Space Activities (CSA) will authorize exports, reexports, and transfers (in- country) of certain items intended for eligible programs or use in space tourism and research, and the expanded License Exception Aircraft, vessels and spacecraft (AVS) will authorize retrieval of spacecraft after splash down. The new License Exception CSA will include most of the Artemis Programs, as well as several other NASA programs, but will not include the Human Landing System (HLS) at this time. The list of programs authorized under License Exception CSA is not static and agencies will update this list consistent with Administration space policy priorities while safeguarding national security.",
+      "comments_close_on": "2027-02-19",
+      "effective_on": "2027-06-01",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25903/export-administration-regulations-combined-space-reform-csr",
+      "significant": true,
+      "industry_tags": [
+        "robotics_machinery",
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "수출관리규정(EAR): 우주산업 규제 개혁(CSR) 임시 최종 규칙",
+      "summary_ko": [
+        "미국 국무부의 미국무기목록(USML)에서 제외된 품목에 대해 수출관리규정(EAR) 통제를 수립하고, 신규 및 기존 라이선스 예외를 확대하여 우주 관련 품목의 수출 절차를 간소화함.",
+        "시행일: 2027년 6월 1일 / 의견마감일: 2027년 2월 19일",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "This rule establishes appropriate Export Administration Regulations (EAR) controls for items removed from the U.S. Munitions List (USML) and introduces new and expanded license exceptions to streamline space commerce exports.",
+        "The rule takes effect on June 1, 2027, with comments closing on February 19, 2027, impacting commercial space activities, eligible programs, and spacecraft retrieval."
+      ]
+    },
+    {
+      "document_number": "2026-25906",
+      "target_agency": "DOE",
+      "publication_date": "2026-12-21",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Revisions to Occupational Radiation Protection Requirements To Support Reform of Nuclear Reactor Testing",
+      "abstract": "The Department of Energy (\"DOE\" or in context, \"the Department\") proposes to update its regulations for occupational radiation protection to enable risk-informed, mission-driven radiation protection. The revisions would ensure that DOE's occupational radiation protection program continues to protect workers and members of the public in a controlled area where a DOE activity is conducted while aligning the program with current scientific understanding and DOE's mission to foster nuclear innovation and technologies. The proposal would eliminate reference to the \"as low as reasonably achievable\" (\"ALARA\") principle and make minor updates to these regulations to improve clarity, delete obsolete references, and make other conforming changes. DOE also is considering the merits of an increase in the public dose limit to better align with current scientific understanding, while continuing to provide reasonable assurance of adequate protection of public health and safety.",
+      "comments_close_on": "2027-01-20",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25906/revisions-to-occupational-radiation-protection-requirements-to-support-reform-of-nuclear-reactor",
+      "significant": false,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "원자력 반응기 시험 개혁을 위한 직업상 방사선 방호 규정 개정안",
+      "summary_ko": [
+        "미국 에너지부(DOE)는 위험 기반 및 임무 중심의 방사선 방호 도입을 위해 직업상 방사선 방호 규정 개정을 제안함.",
+        "시행일 명시된 시행일·마감일 없음 / 의견마감일 2027년 1월 20일",
+        "미국 내 원자력 및 관련 전력·설비 분야에 진출한 한국 제조·진출 기업은 규정 변경에 따른 작업자 안전 및 공공 방호 요건 변화를 검토해야 하며, 직접 영향이 불명확하면 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The Department of Energy proposes updating occupational radiation protection regulations to support nuclear reactor testing reform and risk-informed practices.",
+        "The rule eliminates the ALARA principle reference and updates public dose limits, with comments closing on January 20, 2027, and no effective date specified yet."
+      ]
+    },
     {
       "document_number": "2026-25823",
       "target_agency": "EPA",
