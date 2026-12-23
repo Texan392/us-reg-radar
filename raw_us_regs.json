@@ -1,9 +1,56 @@
 {
-  "fetched_at": "2026-12-22T12:38:46",
+  "fetched_at": "2026-12-23T12:00:26",
   "since_date": "2026-01-01",
   "filter": "RULE & PRORULE since 2026-01-01 across OSHA, BIS, EPA, DOE",
   "count": 48,
   "results": [
+    {
+      "document_number": "2026-26073",
+      "target_agency": "BIS",
+      "publication_date": "2026-12-22",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+      "abstract": "The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule \"DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials\" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending the definition of black mass to include whole end-of-life lithium-ion batteries as well as lithium-ion battery scrap in a processed form. Previously, the definition of black mass inadvertently only referenced shredded lithium-ion battery scrap. In addition, BIS is revising the list of information companies should provide when requesting a DPAS license to support more efficient reviews of such requests. The additional information includes items such as the Schedule B code, material description, and material quantity and value. BIS invites the public to submit comments on whether any additional sales requirements are necessary or appropriate to promote the national defense.",
+      "comments_close_on": null,
+      "effective_on": "2027-01-21",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+      "significant": false
+    },
+    {
+      "document_number": "2026-26009",
+      "target_agency": "BIS",
+      "publication_date": "2026-12-22",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Additions and Revisions to the Entity List",
+      "abstract": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 47 entities to the Entity List, under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE). These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States. This final rule also modifies three existing entries on the Entity List: two entries under Malaysia and one entry under Singapore.",
+      "comments_close_on": null,
+      "effective_on": "2026-12-18",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "significant": false
+    },
+    {
+      "document_number": "2026-26017",
+      "target_agency": "DOE",
+      "publication_date": "2026-12-22",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+      "abstract": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance,\" published on May 16, 2025.",
+      "comments_close_on": null,
+      "effective_on": "2027-06-21",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
+      "significant": true
+    },
     {
       "document_number": "2026-25903",
       "target_agency": "BIS",
@@ -470,22 +517,6 @@
       "significant": false
     },
     {
-      "document_number": "2026-16078",
-      "target_agency": "BIS",
-      "publication_date": "2026-08-06",
-      "type": "Rule",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials",
-      "abstract": "The Bureau of Industry and Security (\"BIS\") is publishing this temporary final rule to restrict the exportation of black mass and tungsten waste and scrap without a license. Specifically, as of August 27, 2026, U.S. persons engaged in the sale of black mass and tungsten waste and scrap must allocate 100 percent of monthly sales to U.S. persons, unless an adjustment or exception is obtained in advance from BIS. This action is taken pursuant to section 101 of the Defense Production Act of 1950, as amended (\"DPA\" or the \"Act\"), the Defense Priorities and Allocations System (15 CFR part 700) and Presidential Determination Pursuant to Section 101 of the Defense Production Act of 1950, as Amended, on Recoverable Critical Minerals and Materials, dated July 30, 2026 (\"DPA Determination on Recoverable CMMs\"), in which the President authorized the Department of Commerce (\"Commerce\") to address the scarcity of recoverable critical minerals and materials (\"CMMs\"). BIS invites the public to submit comments on whether any additional sales requirements are necessary or appropriate to promote the national defense.",
-      "comments_close_on": "2026-11-04",
-      "effective_on": "2026-08-27",
-      "html_url": "https://www.federalregister.gov/documents/2026/08/06/2026-16078/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
-      "significant": false
-    },
-    {
       "document_number": "2026-15227",
       "target_agency": "OSHA",
       "publication_date": "2026-07-28",
@@ -515,22 +546,6 @@
       "effective_on": "2026-07-07",
       "html_url": "https://www.federalregister.gov/documents/2026/07/28/2026-15211/energy-conservation-program-procedures-interpretations-and-policies-for-consideration-of-new-or",
       "significant": true
-    },
-    {
-      "document_number": "2026-14942",
-      "target_agency": "BIS",
-      "publication_date": "2026-07-23",
-      "type": "Rule",
-      "agencies": [
-        "Commerce Department",
-        "Industry and Security Bureau"
-      ],
-      "title": "Implementation of EAR Export Controls on Silencers, Mufflers, and Sound Suppressors; and Other Firearms Related Changes",
-      "abstract": "The Department of Commerce (Commerce), Bureau of Industry and Security (BIS) is revising the Export Administration Regulations (EAR) and the Commerce Control List (CCL) to appropriately control certain silencers, mufflers, and sound suppressors (sound suppressors) that will no longer be described on the International Traffic in Arms Regulations U.S. Munitions List (USML). This interim final rule (IFR) complements a Department of State interim final rule published elsewhere in this issue of the Federal Register (International Traffic in Arms Regulations: USML Category I Firearm Suppressors (1400-AG11) (State IFR)). This transfer of jurisdiction will reduce the regulatory burden on exports of sound suppressors. This IFR also revises the EAR to allow firearms and related items to be temporarily exported and reexported under a license exception as tools of trade, thereby relieving exporters of the regulatory burden of applying for authorization. Finally, this IFR clarifies which items fall within the scope of the EAR's entry clearance requirements for a temporary import.",
-      "comments_close_on": "2026-08-24",
-      "effective_on": "2026-11-20",
-      "html_url": "https://www.federalregister.gov/documents/2026/07/23/2026-14942/implementation-of-ear-export-controls-on-silencers-mufflers-and-sound-suppressors-and-other-firearms",
-      "significant": false
     },
     {
       "document_number": "2026-14854",
@@ -736,21 +751,6 @@
       "effective_on": null,
       "html_url": "https://www.federalregister.gov/documents/2026/07/07/2026-13673/energy-conservation-program-review-of-does-analytic-methods-for-setting-energy-conservation",
       "significant": false
-    },
-    {
-      "document_number": "2026-12475",
-      "target_agency": "DOE",
-      "publication_date": "2026-06-22",
-      "type": "Rule",
-      "agencies": [
-        "Energy Department"
-      ],
-      "title": "Application for Authorization To Transmit Electric Energy to a Foreign Country",
-      "abstract": "The Department of Energy (DOE or the Department) is publishing this document to finalize the proposed rule and respond to comments received on the notice of proposed rulemaking (NOPR) entitled, \"Application for Authorization to Transmit Electric Energy to a Foreign Country,\" published on May 16, 2025. This final rule will simplify the application process for authorizations to transmit electric energy to a foreign country, as required by the Federal Power Act (FPA).",
-      "comments_close_on": null,
-      "effective_on": "2026-07-22",
-      "html_url": "https://www.federalregister.gov/documents/2026/06/22/2026-12475/application-for-authorization-to-transmit-electric-energy-to-a-foreign-country",
-      "significant": true
     }
   ]
 }

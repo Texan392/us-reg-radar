@@ -1,9 +1,97 @@
 {
-  "updated_at": "2026-12-22T12:38:47",
+  "updated_at": "2026-12-23T12:00:39",
   "archive_since": "2026-01-01",
   "disclaimer": "※ 공개된 미국 연방관보(Federal Register) 기반 모니터링 요약이며 법률·인증 자문이 아닙니다. 중요한 의사결정 전 반드시 공식 원문을 확인하세요.",
-  "count": 63,
+  "count": 66,
   "documents": [
+    {
+      "document_number": "2026-26073",
+      "target_agency": "BIS",
+      "publication_date": "2026-12-22",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+      "abstract": "The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule \"DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials\" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending the definition of black mass to include whole end-of-life lithium-ion batteries as well as lithium-ion battery scrap in a processed form. Previously, the definition of black mass inadvertently only referenced shredded lithium-ion battery scrap. In addition, BIS is revising the list of information companies should provide when requesting a DPAS license to support more efficient reviews of such requests. The additional information includes items such as the Schedule B code, material description, and material quantity and value. BIS invites the public to submit comments on whether any additional sales requirements are necessary or appropriate to promote the national defense.",
+      "comments_close_on": "",
+      "effective_on": "2027-01-21",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+      "significant": false,
+      "industry_tags": [
+        "auto_ev_parts",
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "핵심 광물 및 소재 관련 DPAS 규정 정정 고시",
+      "summary_ko": [
+        "상무부 산업안보국(BIS)은 회수된 핵심 광물 및 소재에 대한 DPAS 규정의 블랙 매스 항목을 명확히 하고 리튬이온 배터리 스크랩 및 폐배터리 정의를 추가함.",
+        "시행일 2027-01-21, 의견마감일 명시된 시행일·마감일 없음",
+        "대미 수출입 및 배터리 재활용 관련 한국 기업은 Schedule B 코드, 물품 설명 및 가치 등 DPAS 라이선스 신청 요건 변경 사항을 확인하시기 바랍니다."
+      ],
+      "summary_en": [
+        "BIS published a correction to the DPAS temporary final rule to clarify covered black mass items and add definitions for lithium-ion battery scrap and end-of-life lithium-ion batteries.",
+        "The rule becomes effective on January 21, 2027, and revises information requirements for DPAS license requests."
+      ]
+    },
+    {
+      "document_number": "2026-26009",
+      "target_agency": "BIS",
+      "publication_date": "2026-12-22",
+      "type": "Rule",
+      "agencies": [
+        "Commerce Department",
+        "Industry and Security Bureau"
+      ],
+      "title": "Additions and Revisions to the Entity List",
+      "abstract": "In this rule, the Bureau of Industry and Security (BIS) amends the Export Administration Regulations (EAR) by adding 47 entities to the Entity List, under the destinations of Brazil, People's Republic of China (China), France, Indonesia, Japan, Malaysia, Pakistan, Singapore, South Korea, Taiwan, Thailand, and the United Arab Emirates (UAE). These entities have been determined by the U.S. Government to be acting contrary to the national security or foreign policy interests of the United States. This final rule also modifies three existing entries on the Entity List: two entries under Malaysia and one entry under Singapore.",
+      "comments_close_on": "",
+      "effective_on": "2026-12-18",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list",
+      "significant": false,
+      "industry_tags": [
+        "semiconductor"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "미 상무부, 수출관리규정(EAR) 엔티티 리스트에 한국 포함 12개국 47개 기관 추가",
+      "summary_ko": [
+        "미 상무부 산업안보국(BIS)은 국가안보 및 외교 정책 이익에 반하는 활동을 한 47개 엔티티를 엔티티 리스트에 추가하고 3개 엔티티를 수정함.",
+        "시행일: 2026년 12월 18일 / 의견마감일: 명시된 시행일·마감일 없음",
+        "한국 등 글로벌 진출 기업은 거래 상대방이 신규 엔티티 리스트에 포함되었는지 여부 확인 및 수출 통제 규정 준수 점검 권고."
+      ],
+      "summary_en": [
+        "The Bureau of Industry and Security (BIS) added 47 entities across multiple countries, including South Korea, to the Entity List under the Export Administration Regulations (EAR) for acting contrary to U.S. national security interests.",
+        "The rule took effect on December 18, 2026, with no public comment deadline specified."
+      ]
+    },
+    {
+      "document_number": "2026-26017",
+      "target_agency": "DOE",
+      "publication_date": "2026-12-22",
+      "type": "Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance",
+      "abstract": "The U.S. Department of Energy (DOE) is further extending the effective date of the direct final rule \"Rescinding Regulations for Loans for Minority Business Enterprises Seeking DOE Contracts and Assistance,\" published on May 16, 2025.",
+      "comments_close_on": "",
+      "effective_on": "2027-06-21",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26017/rescinding-regulations-for-loans-for-minority-business-enterprises-seeking-doe-contracts-and",
+      "significant": true,
+      "industry_tags": [],
+      "relevance": "LOW",
+      "title_ko": "미국 에너지부 소수계 기업 대출 관련 규정 철회 연장",
+      "summary_ko": [
+        "미국 에너지부(DOE)가 소수계 기업 대출 관련 규정 철회에 대한 직전 최종 규칙의 시행일을 추가로 연장함.",
+        "시행일 2027년 06월 21일 (의견마감일 명시된 시행일·마감일 없음)",
+        "한국 제조·진출 기업 실무 체크포인트 (직접 영향이 불명확하면 원문 확인 권고)"
+      ],
+      "summary_en": [
+        "The U.S. Department of Energy is further extending the effective date of the direct final rule rescinding regulations for loans for minority business enterprises seeking DOE contracts and assistance.",
+        "The effective date is set for June 21, 2027, with no comment deadline specified."
+      ]
+    },
     {
       "document_number": "2026-25903",
       "target_agency": "BIS",
