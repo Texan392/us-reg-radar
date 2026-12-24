@@ -1,9 +1,69 @@
 {
-  "fetched_at": "2026-12-23T12:00:26",
+  "fetched_at": "2026-12-24T11:58:45",
   "since_date": "2026-01-01",
   "filter": "RULE & PRORULE since 2026-01-01 across OSHA, BIS, EPA, DOE",
   "count": 48,
   "results": [
+    {
+      "document_number": "2026-26215",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-23",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Albuquerque-Bernalillo County, New Mexico; Control of Emissions From Existing Other Solid Waste Incineration Units",
+      "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is notifying the public that we have received a CAA section 111(d)/129 negative declaration from Albuquerque-Bernalillo County in New Mexico for existing incinerators subject to the Other Solid Waste Incineration units (OSWI) Emission Guidelines (EG). This negative declaration certifies that existing incinerators subject to the OSWI EG and the requirements of CAA sections 111(d) and 129 do not exist within specified jurisdictions in Albuquerque-Bernalillo County. The EPA is proposing to accept the negative declaration and amend the agency regulations in accordance with the requirements of the CAA.",
+      "comments_close_on": "2027-01-22",
+      "effective_on": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26215/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants",
+      "significant": false
+    },
+    {
+      "document_number": "2026-26197",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-23",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Procedures for Chemical Risk Evaluation Under the Toxic Substances Control Act (TSCA)",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is finalizing amendments to the procedural framework rule for conducting risk evaluations under the Toxic Substances Control Act (TSCA). Specifically, EPA is amending rule provisions related to certain regulatory definitions, the scoping of risk evaluations, the scope of risk determinations, what EPA considers in conducting risk evaluations and making risk determinations, the process for revising risk evaluation documents, and the requirements for manufacturer-requested risk evaluations. These changes are intended to align the procedural framework rule with the best reading of the statute and to ensure that the procedural framework rule does not impede the timely completion of risk evaluations or impair the effective and efficient protection of health and the environment.",
+      "comments_close_on": null,
+      "effective_on": "2026-12-23",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26197/procedures-for-chemical-risk-evaluation-under-the-toxic-substances-control-act-tsca",
+      "significant": true
+    },
+    {
+      "document_number": "2026-26133",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-23",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Extension of Tolerances for Emergency Exemptions; Multiple Chemicals",
+      "abstract": "This regulation extends time-limited tolerances for residues of clothianidin, kasugamycin, and methyl bromide in or on various commodities as identified in this document. The preexisting time- limited tolerances, which expire on December 31, 2029, are in response to EPA's granting of emergency exemptions under section 18 of the Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA) authorizing use of these pesticides. The Federal Food, Drug, and Cosmetic Act (FFDCA) requires EPA to establish a time-limited tolerance or exemption from the requirement for a tolerance for pesticide chemical residues in food that will result from the use of a pesticide under an emergency exemption granted by EPA under FIFRA. Additionally, EPA is removing the time-limited tolerance for residues of triclopyr in or on sugarcane, cane commodities.",
+      "comments_close_on": null,
+      "effective_on": "2026-12-23",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26133/extension-of-tolerances-for-emergency-exemptions-multiple-chemicals",
+      "significant": false
+    },
+    {
+      "document_number": "2026-26112",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-23",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Trichloroethylene (TCE); Regulation Under the Toxic Substances Control Act (TSCA); Compliance Date Extensions",
+      "abstract": "The Environmental Protection Agency (EPA or Agency) is finalizing a rule to extend certain compliance dates applicable to certain entities subject to the regulation of trichloroethylene (TCE) under the Toxic Substances Control Act (TSCA) until December 31, 2027, including for certain chemical processors in meeting the prohibition compliance deadline for the processing of TCE, industrial and commercial use of TCE as a processing aid, and associated wastewater disposal; and for refrigerant manufacturers in meeting the compliance deadline for phasing down TCE feedstock in the production of HFC-134a (1,1,1,2-tetrafluoroethane; CASRN 811-97-2). This compliance extension will allow for necessary and reasonable transition periods for regulated entities under TSCA section 6(d).",
+      "comments_close_on": null,
+      "effective_on": "2026-12-23",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/23/2026-26112/trichloroethylene-tce-regulation-under-the-toxic-substances-control-act-tsca-compliance-date",
+      "significant": false
+    },
     {
       "document_number": "2026-26073",
       "target_agency": "BIS",
@@ -250,21 +310,6 @@
       "significant": false
     },
     {
-      "document_number": "2026-24080",
-      "target_agency": "EPA",
-      "publication_date": "2026-11-27",
-      "type": "Proposed Rule",
-      "agencies": [
-        "Environmental Protection Agency"
-      ],
-      "title": "Reducing Complexity in Management of Leather Waste",
-      "abstract": "EPA is proposing to revise the regulations defining solid wastes that are not hazardous wastes by adding a new exclusion. The proposed revision specifies that leather articles used as personal protective equipment are not hazardous wastes when discarded, if they meet the same standards applicable to the currently excluded waste scrap leather from various leather product manufacturing industries.",
-      "comments_close_on": "2027-01-26",
-      "effective_on": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24080/reducing-complexity-in-management-of-leather-waste",
-      "significant": false
-    },
-    {
       "document_number": "2026-23999",
       "target_agency": "BIS",
       "publication_date": "2026-11-25",
@@ -294,51 +339,6 @@
       "comments_close_on": "2027-01-19",
       "effective_on": "2026-11-19",
       "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
-      "significant": false
-    },
-    {
-      "document_number": "2026-23580",
-      "target_agency": "EPA",
-      "publication_date": "2026-11-19",
-      "type": "Rule",
-      "agencies": [
-        "Environmental Protection Agency"
-      ],
-      "title": "Approval and Promulgation of State Air Quality Plans for Designated Facilities and Pollutants; Texas; Control of Emissions From Existing Municipal Solid Waste Landfills",
-      "abstract": "Pursuant to the Federal Clean Air Act (CAA or the Act), the Environmental Protection Agency (EPA) is approving the CAA section 111(d) State plan submitted by the State of Texas for sources subject to the Municipal Solid Waste (MSW) Landfills Emission Guidelines (EG). The Texas MSW landfills plan was submitted to fulfill the State's obligations under CAA section 111(d) to implement and enforce the requirements under the MSW Landfills EG. The EPA is approving the State plan and amending the agency regulations in accordance with the requirements of the CAA.",
-      "comments_close_on": null,
-      "effective_on": "2026-12-21",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/19/2026-23580/approval-and-promulgation-of-state-air-quality-plans-for-designated-facilities-and-pollutants-texas",
-      "significant": false
-    },
-    {
-      "document_number": "2026-22888",
-      "target_agency": "EPA",
-      "publication_date": "2026-11-10",
-      "type": "Rule",
-      "agencies": [
-        "Environmental Protection Agency"
-      ],
-      "title": "Modification of Significant New Uses of Certain Chemical Substances (23-1.M)",
-      "abstract": "EPA is amending significant new use rules (SNURs) issued under section 5(a)(2) of the Toxic Substances Control Act (TSCA) for certain chemical substances identified herein, which were the subject of premanufacture notices (PMNs) and significant new use notices (SNUNs). This action amends the SNURs by allowing certain new uses reported in the SNUNs or PMNs without additional notification requirements, modifying the significant new use notification requirements based on the actions and determinations for the SNUN or PMN submissions or based on the examination of new test data or other information, and making technical amendments to several SNURs. EPA is issuing these amendments based on review of new and existing data for the chemical substances.",
-      "comments_close_on": null,
-      "effective_on": "2027-01-11",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/10/2026-22888/modification-of-significant-new-uses-of-certain-chemical-substances-23-1m",
-      "significant": false
-    },
-    {
-      "document_number": "2026-22788",
-      "target_agency": "EPA",
-      "publication_date": "2026-11-09",
-      "type": "Rule",
-      "agencies": [
-        "Environmental Protection Agency"
-      ],
-      "title": "National Emission Standards for Hazardous Air Pollutants: Polyvinyl Chloride and Copolymer Production Reconsideration; New Major Source Process Wastewater Standards",
-      "abstract": "The U.S. Environmental Protection Agency (EPA) is finalizing amendments to the national emission standards for hazardous air pollutants (NESHAP) for the Polyvinyl Chloride (PVC) and Copolymer Production source category (\"PVC NESHAP\") under Clean Air Act (CAA) section 112. For new major sources, the EPA is finalizing the removal of the total non-vinyl chloride organic hazardous air pollutant (HAP) process wastewater emission limit and the associated testing, monitoring, recordkeeping, and reporting requirements. The EPA is also finalizing that the new major source vinyl chloride emission limit acts as a surrogate for non-vinyl chloride organic HAP emissions from process wastewater. The EPA is not taking final action on other aspects of the reconsideration proposal at this time.",
-      "comments_close_on": null,
-      "effective_on": "2026-11-09",
-      "html_url": "https://www.federalregister.gov/documents/2026/11/09/2026-22788/national-emission-standards-for-hazardous-air-pollutants-polyvinyl-chloride-and-copolymer-production",
       "significant": false
     },
     {
