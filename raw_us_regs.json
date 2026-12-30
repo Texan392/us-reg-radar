@@ -1,9 +1,39 @@
 {
-  "fetched_at": "2026-12-29T13:31:12",
+  "fetched_at": "2026-12-30T12:10:30",
   "since_date": "2026-01-01",
   "filter": "RULE & PRORULE since 2026-01-01 across OSHA, BIS, EPA, DOE",
   "count": 48,
   "results": [
+    {
+      "document_number": "2026-26458",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-29",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is amending certain compliance provisions and test procedures related to model year (MY) 2027 and later heavy-duty highway engines. These amendments include changes to the regulatory useful life periods and the emission- related warranty periods as well as clarifications and corrections for certain regulatory compliance provisions, including provisions adopted in January 2023 as well as in other provisions adopted in earlier rules, to support the MYs 2027 and later program for heavy-duty highway engines and vehicles. The EPA is also making nonconformance penalties (NCPs) available to manufacturers of medium heavy-duty engines (Medium HDE) and heavy heavy-duty engines (Heavy HDE) beginning in MY 2027. In addition, the EPA is amending the requirements for selective catalytic reduction (SCR) system inducements for newly manufactured diesel-fueled highway engines and vehicles (i.e., light- and medium-duty vehicles and heavy-duty engines) and nonroad engines and equipment.",
+      "comments_close_on": null,
+      "effective_on": "2027-03-01",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
+      "significant": false
+    },
+    {
+      "document_number": "2026-26453",
+      "target_agency": "DOE",
+      "publication_date": "2026-12-29",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Securing the United States Bulk-Power System",
+      "abstract": "Pursuant to the Executive order of August 26, 2026, Declaring a National Emergency to Secure the United States Bulk-Power System, the U.S. Department of Energy (DOE or the Department) proposes procedures to identify and review certain transactions involving foreign-produced bulk-power system electric equipment, including foreign-produced associated articles that directly perform or materially govern the protection, control, configuration, remote access, updating, safety, availability, restoration, or recovery functions of identifiable bulk- power system electric equipment, and, where warranted, prohibit a transaction or authorize it by license subject to mitigation. The proposed rule would establish procedures for determining Covered Foreign Entities; reviewing transactions initiated after August 26, 2026; protecting sensitive information; and enforcing Final Determinations, licenses, and mitigation requirements. The proposed framework is targeted and risk-based and would take into consideration bulk-power system reliability and safety, continuity of essential service, the availability of secure replacements, and supply-chain constraints.",
+      "comments_close_on": "2027-03-01",
+      "effective_on": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
+      "significant": false
+    },
     {
       "document_number": "2026-26215",
       "target_agency": "EPA",
@@ -292,21 +322,6 @@
       "comments_close_on": "2026-12-28",
       "effective_on": null,
       "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24084/technical-updates-to-the-rcra-hazardous-waste-permitting-regulations-permitting-technical-updates",
-      "significant": false
-    },
-    {
-      "document_number": "2026-24082",
-      "target_agency": "EPA",
-      "publication_date": "2026-11-27",
-      "type": "Proposed Rule",
-      "agencies": [
-        "Environmental Protection Agency"
-      ],
-      "title": "Significant New Use Rule on a Chemical Substance (P-24-195)",
-      "abstract": "EPA is proposing a significant new use rule (SNUR) under the Toxic Substances Control Act (TSCA) for a chemical substance that was the subject of a premanufacture notice (PMN) and is also subject to an Order issued by EPA pursuant to TSCA. The SNUR requires persons to notify EPA at least 90 days before commencing the manufacture (defined by statute to include import) or processing of this chemical substance for an activity that is designated as a significant new use in the SNUR. The required notification initiates EPA's evaluation of the conditions of that use for that chemical substance. In addition, the manufacture or processing for the significant new use may not commence until EPA has conducted a review of the required notification; made an appropriate determination regarding that notification; and taken such actions as required by that determination.",
-      "comments_close_on": "2026-12-28",
-      "effective_on": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/11/27/2026-24082/significant-new-use-rule-on-a-chemical-substance-p-24-195",
       "significant": false
     },
     {
@@ -736,21 +751,6 @@
       "effective_on": null,
       "html_url": "https://www.federalregister.gov/documents/2026/07/07/2026-13674/energy-conservation-program-procedures-interpretations-and-policies-for-consideration-of-new-or",
       "significant": true
-    },
-    {
-      "document_number": "2026-13673",
-      "target_agency": "DOE",
-      "publication_date": "2026-07-07",
-      "type": "Proposed Rule",
-      "agencies": [
-        "Energy Department"
-      ],
-      "title": "Energy Conservation Program: Review of DOE's Analytic Methods for Setting Energy Conservation Standards",
-      "abstract": "The U.S. Department of Energy (\"DOE\" or the \"Department\") requests comment regarding the assumptions, models, and methodologies that DOE uses in setting energy conservation standards for covered products and equipment. Relatedly, DOE also requests comments on the report summarizing the work conducted by the National Academies of Sciences, Engineering, and Medicine (\"NASEM\") Committee on Review of Methods for Setting Building and Equipment Performance Standards. DOE also welcomes the submission of data, peer-reviewed studies, and other relevant information related to how DOE might implement NASEM report recommendations and to DOE's analytical methodology for evaluating energy conservation standards in general.",
-      "comments_close_on": "2026-09-08",
-      "effective_on": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/07/07/2026-13673/energy-conservation-program-review-of-does-analytic-methods-for-setting-energy-conservation",
-      "significant": false
     }
   ]
 }

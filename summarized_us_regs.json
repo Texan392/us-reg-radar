@@ -1,9 +1,38 @@
 {
-  "updated_at": "2026-12-29T13:31:12",
+  "updated_at": "2026-12-30T12:10:47",
   "archive_since": "2026-01-01",
   "disclaimer": "※ 공개된 미국 연방관보(Federal Register) 기반 모니터링 요약이며 법률·인증 자문이 아닙니다. 중요한 의사결정 전 반드시 공식 원문을 확인하세요.",
-  "count": 70,
+  "count": 71,
   "documents": [
+    {
+      "document_number": "2026-26453",
+      "target_agency": "DOE",
+      "publication_date": "2026-12-29",
+      "type": "Proposed Rule",
+      "agencies": [
+        "Energy Department"
+      ],
+      "title": "Securing the United States Bulk-Power System",
+      "abstract": "Pursuant to the Executive order of August 26, 2026, Declaring a National Emergency to Secure the United States Bulk-Power System, the U.S. Department of Energy (DOE or the Department) proposes procedures to identify and review certain transactions involving foreign-produced bulk-power system electric equipment, including foreign-produced associated articles that directly perform or materially govern the protection, control, configuration, remote access, updating, safety, availability, restoration, or recovery functions of identifiable bulk- power system electric equipment, and, where warranted, prohibit a transaction or authorize it by license subject to mitigation. The proposed rule would establish procedures for determining Covered Foreign Entities; reviewing transactions initiated after August 26, 2026; protecting sensitive information; and enforcing Final Determinations, licenses, and mitigation requirements. The proposed framework is targeted and risk-based and would take into consideration bulk-power system reliability and safety, continuity of essential service, the availability of secure replacements, and supply-chain constraints.",
+      "comments_close_on": "2027-03-01",
+      "effective_on": "",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26453/securing-the-united-states-bulk-power-system",
+      "significant": false,
+      "industry_tags": [
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "미국 대규모 전력 시스템 보안 확보를 위한 규정 제정안",
+      "summary_ko": [
+        "미국 에너지부는 국가 비상사태 선언에 따라 외국산 대규모 전력 시스템(BPS) 전기 장비 및 관련 통제·보안 기기 거래를 식별하고 심사·규제하는 절차를 제안함",
+        "시행일 명시된 시행일·마감일 없음 / 의견마감일 2027년 3월 1일",
+        "미국 전력·전기 시장에 진출하거나 관련 부품을 공급하는 한국 제조·수출 기업은 거래 제한 및 완화 조치 대상 여부의 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The U.S. Department of Energy proposes procedures to review, license, mitigate, or prohibit transactions involving foreign-produced bulk-power system electric equipment and associated control articles.",
+        "No effective date is specified, comments close on March 1, 2027, and the framework establishes rules for identifying Covered Foreign Entities and reviewing transactions initiated after August 26, 2026."
+      ]
+    },
     {
       "document_number": "2026-26215",
       "target_agency": "EPA",
