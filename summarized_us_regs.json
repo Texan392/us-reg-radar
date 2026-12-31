@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T12:10:47",
+  "updated_at": "2026-12-31T12:16:47",
   "archive_since": "2026-01-01",
   "disclaimer": "※ 공개된 미국 연방관보(Federal Register) 기반 모니터링 요약이며 법률·인증 자문이 아닙니다. 중요한 의사결정 전 반드시 공식 원문을 확인하세요.",
-  "count": 71,
+  "count": 72,
   "documents": [
     {
       "document_number": "2026-26453",
@@ -31,6 +31,36 @@
       "summary_en": [
         "The U.S. Department of Energy proposes procedures to review, license, mitigate, or prohibit transactions involving foreign-produced bulk-power system electric equipment and associated control articles.",
         "No effective date is specified, comments close on March 1, 2027, and the framework establishes rules for identifying Covered Foreign Entities and reviewing transactions initiated after August 26, 2026."
+      ]
+    },
+    {
+      "document_number": "2026-26458",
+      "target_agency": "EPA",
+      "publication_date": "2026-12-29",
+      "type": "Rule",
+      "agencies": [
+        "Environmental Protection Agency"
+      ],
+      "title": "Amendments and Nonconformance Penalties for Model Year 2027 and Later Heavy-Duty Highway Engines and Amendments to Inducement Provisions for SCR-Equipped Diesel Engines",
+      "abstract": "The U.S. Environmental Protection Agency (EPA) is amending certain compliance provisions and test procedures related to model year (MY) 2027 and later heavy-duty highway engines. These amendments include changes to the regulatory useful life periods and the emission- related warranty periods as well as clarifications and corrections for certain regulatory compliance provisions, including provisions adopted in January 2023 as well as in other provisions adopted in earlier rules, to support the MYs 2027 and later program for heavy-duty highway engines and vehicles. The EPA is also making nonconformance penalties (NCPs) available to manufacturers of medium heavy-duty engines (Medium HDE) and heavy heavy-duty engines (Heavy HDE) beginning in MY 2027. In addition, the EPA is amending the requirements for selective catalytic reduction (SCR) system inducements for newly manufactured diesel-fueled highway engines and vehicles (i.e., light- and medium-duty vehicles and heavy-duty engines) and nonroad engines and equipment.",
+      "comments_close_on": "",
+      "effective_on": "2027-03-01",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/29/2026-26458/amendments-and-nonconformance-penalties-for-model-year-2027-and-later-heavy-duty-highway-engines-and",
+      "significant": false,
+      "industry_tags": [
+        "auto_ev_parts",
+        "power_electrical"
+      ],
+      "relevance": "HIGH",
+      "title_ko": "2027년형 이후 대형 고속도로 엔진 및 SCR 디젤 엔진 유도장치 개정안",
+      "summary_ko": [
+        "미국 EPA는 2027년형 이후 대형 고속도로 엔진의 규제 내구 기간, 배출가스 관련 보증 기간을 변경하고 비순응 벌금(NCP)을 도입함.",
+        "시행일: 2027년 3월 1일 / 의견마감일: 명시된 시행일·마감일 없음",
+        "미국으로 대형 엔진 및 관련 부품을 수출·제조하는 한국 기업은 변경된 배출가스 보증 및 SCR 유도장치 요건에 대한 원문 확인 권고"
+      ],
+      "summary_en": [
+        "The EPA amended compliance provisions, useful life periods, emission warranty periods, and nonconformance penalties for model year 2027 and later heavy-duty highway engines.",
+        "Effective March 1, 2027, the rule also updates selective catalytic reduction (SCR) system inducement requirements for applicable diesel engines and equipment."
       ]
     },
     {
